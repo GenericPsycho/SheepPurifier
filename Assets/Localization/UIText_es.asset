@@ -1,0 +1,168 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UIText_es
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: es
+  m_SharedData: {fileID: 11400000, guid: 65060bcd3b1bf444d984d3acf9b6af27, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 15097139200
+    m_Localized: FACIL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63012868096
+    m_Localized: NORMAL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65328123904
+    m_Localized: DIFICIL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67605630976
+    m_Localized: 'VAS A SER
+
+      UNA MOMIA
+
+      ANTES DE QUE
+
+      TERMINES
+      ESTO'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 197561946112
+    m_Localized: Las ovejas se corrompen con menos frequencia, las galletas son menos
+      peligrosas, y tienes un minuto extra en el temporizador. Tomalo con calma.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 200535707648
+    m_Localized: Dificultad predeterminada. Algo retador, pero no injusto.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 202666414080
+    m_Localized: "Corrupciones m\xE1s frecuentes, galletas m\xE1s agresivas, y sus
+      ovejas drenan m\xE1s tiempo. Buena suerte."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 204138614784
+    m_Localized: Ni lo pienses.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 452784958476288
+    m_Localized: AYUDA
+    m_Metadata:
+      m_Items: []
+  - m_Id: 452740532408320
+    m_Localized: JUGAR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 452790406877184
+    m_Localized: SALIR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 452795398098944
+    m_Localized: AJUSTES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 480552261783552
+    m_Localized: "\xBFSEGURO?"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502590359736320
+    m_Localized: 'IDIOMA:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 513840674246656
+    m_Localized: 'EFECTOS DE SONIDO:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 522103537012736
+    m_Localized: "M\xDASICA:"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 536356671197184
+    m_Localized: SELECCIONA DIFICULTAD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1606252012244992
+    m_Localized: RESUMIR
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1606224329838592
+    m_Localized: PAUSADO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2313067188457472
+    m_Localized: "SUBT\xCDTULOS:"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2562338437468160
+    m_Localized: PUNTAJE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2601326221201408
+    m_Localized: PUNTUACIONES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2601328100249600
+    m_Localized: PUESTO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2601331417944064
+    m_Localized: NOMBRE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2601333267632128
+    m_Localized: PUNTAJE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2605787194855424
+    m_Localized: FIN DEL JUEGO
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2605904576647168
+    m_Localized: GUARDAR PUNTAJE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2613421864128512
+    m_Localized: "(TU PUNTAJE SE PERDER\xC1)"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2619351934701568
+    m_Localized: "\xA1PUNTUACI\xD3N ALTA!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2667376556118016
+    m_Localized: BONUS DE DIFICULTAD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2667380809142272
+    m_Localized: PUNTAJE FINAL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2667382889517056
+    m_Localized: ESCRIBA UN NOMBRE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2667385221550080
+    m_Localized: ESCRIBA UN NOMBRE CON 4 DIGITOS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2668723846254592
+    m_Localized: BORRAR PUNTAJES
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

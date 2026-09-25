@@ -1,0 +1,150 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8408444661015491461
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 177444649123700960}
+  - component: {fileID: 3229976815695325000}
+  - component: {fileID: 5603773057734621279}
+  m_Layer: 5
+  m_Name: FMODController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &177444649123700960
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8408444661015491461}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!222 &3229976815695325000
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8408444661015491461}
+  m_CullTransparentMesh: 1
+--- !u!114 &5603773057734621279
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8408444661015491461}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd885437df751ae469946379ac1f44fc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FMODController
+  <MusicMenu>k__BackingField:
+    Guid:
+      Data1: -1406626815
+      Data2: 1117439060
+      Data3: 1705231807
+      Data4: 1317647075
+    Path: event:/music/mainmenu
+  <MusicGame>k__BackingField:
+    Guid:
+      Data1: -1698153536
+      Data2: 1106755022
+      Data3: -1309655897
+      Data4: 1090257001
+    Path: event:/music/maingame
+  <CookieDefault>k__BackingField:
+    Guid:
+      Data1: 839247210
+      Data2: 1266528295
+      Data3: 1279104901
+      Data4: -729056877
+    Path: event:/sfx/voiceDefault
+  <CookieDefeat>k__BackingField:
+    Guid:
+      Data1: -815705431
+      Data2: 1327804662
+      Data3: 1879519408
+      Data4: -229948400
+    Path: event:/sfx/voiceDefeat
+  <CookieVictory>k__BackingField:
+    Guid:
+      Data1: 486193471
+      Data2: 1337061640
+      Data3: 2001932440
+      Data4: -1040489408
+    Path: event:/sfx/voiceVictory
+  <ButtonPress>k__BackingField:
+    Guid:
+      Data1: 2044898156
+      Data2: 1148042612
+      Data3: 552497338
+      Data4: -15257451
+    Path: event:/sfx/buttonPress
+  <SheepPurify>k__BackingField:
+    Guid:
+      Data1: -66707737
+      Data2: 1202778854
+      Data3: -284678476
+      Data4: -2105479468
+    Path: event:/sfx/sheepPurify
+  <SheepCorrupt>k__BackingField:
+    Guid:
+      Data1: 1134704805
+      Data2: 1192840731
+      Data3: 686707086
+      Data4: 1688557712
+    Path: event:/sfx/sheepCorrupt
+  <PointsUp>k__BackingField:
+    Guid:
+      Data1: -720813261
+      Data2: 1086185911
+      Data3: -106863726
+      Data4: 2013779184
+    Path: event:/sfx/pointsUp
+  <TableComplete>k__BackingField:
+    Guid:
+      Data1: -523598310
+      Data2: 1149307219
+      Data3: 1684385951
+      Data4: -1548934492
+    Path: event:/sfx/tableComplete
+  <Timer>k__BackingField:
+    Guid:
+      Data1: 1074334593
+      Data2: 1225615029
+      Data3: -361303635
+      Data4: 662130094
+    Path: event:/sfx/timer
+  <Toasty>k__BackingField:
+    Guid:
+      Data1: -1829994392
+      Data2: 1214770127
+      Data3: -1195552374
+      Data4: 1928813755
+    Path: event:/sfx/toasty
+  <Squee>k__BackingField:
+    Guid:
+      Data1: -118504638
+      Data2: 1156414870
+      Data3: -529353851
+      Data4: 1544946888
+    Path: event:/sfx/squeak

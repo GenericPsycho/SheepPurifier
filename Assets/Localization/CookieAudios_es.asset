@@ -1,0 +1,383 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97269afb30aa84742ae3f3342603618a, type: 3}
+  m_Name: CookieAudios_es
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.AssetTable
+  m_LocaleId:
+    m_Code: es
+  m_SharedData: {fileID: 11400000, guid: e5ac9b63e3e956041a542644f653c0e6, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 11905273856
+    m_Localized: e41e6bb549732e3459cf3dfa70ef2a16
+    m_Metadata:
+      m_Items: []
+  - m_Id: 80888991744
+    m_Localized: dab1d4443cb76894e91131e87924228f
+    m_Metadata:
+      m_Items: []
+  - m_Id: 83611095040
+    m_Localized: a44dabb0c00374f479cc41c459d27cb2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 90405867520
+    m_Localized: 0c0bccfc1e1c80a4fad5e2c1fb8fa67d
+    m_Metadata:
+      m_Items: []
+  - m_Id: 92402356224
+    m_Localized: f9dbf5f8335843640a2c67256ad19290
+    m_Metadata:
+      m_Items: []
+  - m_Id: 95774576640
+    m_Localized: 9a96ef09d3de03f4a9d2744b5ed49bba
+    m_Metadata:
+      m_Items: []
+  - m_Id: 98073055232
+    m_Localized: e8cd959954c91b74e83b45a218741266
+    m_Metadata:
+      m_Items: []
+  - m_Id: 99817885696
+    m_Localized: f6d4906c6737c84418730804d59a227f
+    m_Metadata:
+      m_Items: []
+  - m_Id: 102263164928
+    m_Localized: 16e2a01edad25ed4ab6dcc2c92e140d6
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58271421173760
+    m_Localized: b144df95a788792459a1a6b202df918b
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58273698680832
+    m_Localized: 2d0d886b6c0a62147aa50f0d1aba155a
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58275611283456
+    m_Localized: 8ce36abc4164015468434c63ec472b1a
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58286550028288
+    m_Localized: 027454224f393664498f54dc4a54c682
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58292992479232
+    m_Localized: f3a3432b944e888478a06f3d79e83189
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58288462630912
+    m_Localized: 0ece347c87511a24abd03c370c65e941
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58284704534528
+    m_Localized: 1835691ec62730f49a5476f7fd91a1e9
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58282120843264
+    m_Localized: 5529275da391fbf43867de8a148d65d8
+    m_Metadata:
+      m_Items: []
+  - m_Id: 58279033835520
+    m_Localized: 83fc5ac6496e4e544a4895ae2517a588
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59046104928256
+    m_Localized: 0a048a6a57099a042b7b6a541f896d29
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59050685108224
+    m_Localized: 078cb256fbf7c9b46813a21c6a143c5f
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59137763053568
+    m_Localized: 20337b1641d89564fb4532cd7041d715
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59139503689728
+    m_Localized: 9eba77359d2ed8545986ff04647e902b
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59141315629056
+    m_Localized: 1abd6d7dddaa7c447b65f3f0f377d89a
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59143094013952
+    m_Localized: 1cd8cbc8bfc0dc946bf52493dd6e2b15
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59147833577472
+    m_Localized: 90146576afa51e447ac44a6c511d9b7b
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59150643761152
+    m_Localized: b8002d158fa6bfc489295c8eca7f46f0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59153030320128
+    m_Localized: 6ee6276cc43d6c14986fefb19aead2bd
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59160676536320
+    m_Localized: 98bfd1c50ad099a4199bd0f70235472d
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59155593039872
+    m_Localized: b610d25e11e901743a5b8e919fcade8b
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59158931705856
+    m_Localized: e7987992d31a9f14692a5e701e4d2f91
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59084373757952
+    m_Localized: b681d23606739b8419c97a96e3dab4c5
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59162794659840
+    m_Localized: 93c12d383ecb38643813813e4f310da0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59164669513728
+    m_Localized: b604c75c15f59c34b8adea7068b6b4e2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59166657613824
+    m_Localized: bb63820f2c2bbd5488b210693433d967
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59168528273408
+    m_Localized: ed315a27a2ab27f4a8bd02dddad82dda
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59170445070336
+    m_Localized: 8dddecb55ece88e47b50325c9c6612ed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59172756131840
+    m_Localized: a229f1474290b8e4db522d23bc16e652
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59174572265472
+    m_Localized: 20a30392b19ad6c41928a9339d30768d
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59117475205120
+    m_Localized: c15b100e1f8e6c549b2f82b13812ad96
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59119605911552
+    m_Localized: a8d57ff0a7acd8e49938ef5be9f7f210
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59121552068608
+    m_Localized: 0134d38b72aa5fa499e1480c1d0a76e4
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59125398245376
+    m_Localized: d8bbb2d28e3cd1644a5df0aa9deb4d38
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59127692529664
+    m_Localized: c1364b3d8a4c3b24b8ecf95bbcb03f47
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59129336696832
+    m_Localized: 78c5460c3e7a8ea4e9425875ee5d8deb
+    m_Metadata:
+      m_Items: []
+  - m_Id: 59135980474368
+    m_Localized: 62b2690bf5d0e4045b4c67239e4d511e
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69350129930240
+    m_Localized: 505dc76c8c775c6438518b18e979536a
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69352038338560
+    m_Localized: 24fc3f098a294fb4ebb6c5f57193bbdc
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69354492006400
+    m_Localized: 1d4f29ffe9d7d0c4e98370c0d2376035
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69356740153344
+    m_Localized: 98a785a472ebee44d9b3372f608af047
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69358619201536
+    m_Localized: cf6823ff517a6494d8d7f995c274f94b
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69361605545984
+    m_Localized: 0292ab5f1c6dc724499bb83efc2147d8
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69363413291008
+    m_Localized: 6c605be1653336d45a43e44ce09564d2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69365162315776
+    m_Localized: 53931fa70cee20d46820e9ca7a976243
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69366571601920
+    m_Localized: 8d63e6f1391535546a31121a7466af7a
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69402126716928
+    m_Localized: 403a0a3df593dbf4a90f17e3005cba3e
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69373517369344
+    m_Localized: 77e5d80426bb9b845865158170ad14ca
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69393582919680
+    m_Localized: 81fbd6bc913e29645bf714b4d93cc38c
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69396229525504
+    m_Localized: 760d578df397a544a9c74e794195a5c6
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69397471039488
+    m_Localized: 5f23ab5b854028140b3f97e59b18a135
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69403884130304
+    m_Localized: cb70160eea9663349ae6ac291faeb12e
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69405809315840
+    m_Localized: b262a92bf62522242ad7073867c1a1f6
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69407348625408
+    m_Localized: 927350ee95247074498539ebd5c9d0de
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69412562145280
+    m_Localized: 7f7344916bc314b41a842695cbcb545d
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69434854871040
+    m_Localized: 06f9d3d3d160a6d478f8f712c28f3766
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69436616478720
+    m_Localized: b6ac244a90c22a44ebc37397d69eb57b
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69439636377600
+    m_Localized: f3ac87195ab637f42bba6822c42e7620
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69442756939776
+    m_Localized: 866629dd5e35094499ca758ae5f31c6a
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69444162031616
+    m_Localized: 596f851b5c1f38e4fbc50675226c52ab
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69445692952576
+    m_Localized: f0b2f53b88e13ec4ab72158e7e8c384b
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69448998064128
+    m_Localized: 6d863a8999b124148bc27d9443a8cb80
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69450302492672
+    m_Localized: 1e66a743443d908479dd9eac8eb0a453
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69372170997760
+    m_Localized: 1d82eaee978abeb40b4ccb2c4054c15a
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69399207481344
+    m_Localized: 1e4e06da19bde1741bcc6ee9545cfb04
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69400843259904
+    m_Localized: 90568c16e904ea348a11f6d0aa8ab126
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69374897295360
+    m_Localized: e62bd4c391be68f4b93789e6be3698ed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69378382761984
+    m_Localized: 2ff1f8d6f3b078642a0eddf1eeab2b52
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69379724939264
+    m_Localized: 2aef652af7d95c547945bc5f92937ff8
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69381100670976
+    m_Localized: 71979a54d57b9054f934f219fcb26300
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69382476402688
+    m_Localized: dc1ef5826131b6346b889b72592b4563
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69383868911616
+    m_Localized: 9094d5102454ac143910134422c40dcd
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69388079992832
+    m_Localized: 65419c3a01a89f443953ce0f712bcefd
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69414118232064
+    m_Localized: cc81f16eb0e92e940b3d31e3313e380e
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69417456898048
+    m_Localized: f705aba2bcabed04da893555eb6ba782
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69419755376640
+    m_Localized: 178eb4a9937d76041a75909e90d42db1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69421114331136
+    m_Localized: 70943defa56d6c54b92a5e7bf0c9cbc7
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69422490062848
+    m_Localized: 9b70b8c085b5726418d0b824827e1137
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69424805318656
+    m_Localized: 3243e758fcdb3ac45845010be117806f
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69427435147264
+    m_Localized: f17ed47064516364c988daef076a68b6
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69429146423296
+    m_Localized: 4bb682900350c284487fbfb2f85e0149
+    m_Metadata:
+      m_Items: []
+  - m_Id: 69433227481088
+    m_Localized: d214a66dff29c3444a53e0bc1011695b
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

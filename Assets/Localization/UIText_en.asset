@@ -1,0 +1,168 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UIText_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 65060bcd3b1bf444d984d3acf9b6af27, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 15097139200
+    m_Localized: EASY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 63012868096
+    m_Localized: NORMAL
+    m_Metadata:
+      m_Items: []
+  - m_Id: 65328123904
+    m_Localized: HARD
+    m_Metadata:
+      m_Items: []
+  - m_Id: 67605630976
+    m_Localized: 'YOU WILL BE
+
+      A WRINKLY OLD
+
+      CORPSE BEFORE
+
+      YOU
+      FINISH THIS'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 204138614784
+    m_Localized: Don't even bother.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 197561946112
+    m_Localized: Lower corrupt rate, cookies are less dangerous, and you have an
+      extra minute on the timer. Take it slow.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 200535707648
+    m_Localized: Default difficulty. Challenging but not unfair.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 202666414080
+    m_Localized: Corrupt rate is higher, the cookies are more aggressive, and they
+      drain more time. Good luck.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 452740532408320
+    m_Localized: PLAY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 452784958476288
+    m_Localized: HELP
+    m_Metadata:
+      m_Items: []
+  - m_Id: 452795398098944
+    m_Localized: SETTINGS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 452790406877184
+    m_Localized: QUIT
+    m_Metadata:
+      m_Items: []
+  - m_Id: 480552261783552
+    m_Localized: ARE YOU SURE?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 502590359736320
+    m_Localized: 'LANGUAGE:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 513840674246656
+    m_Localized: 'SFX VOLUME:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 522103537012736
+    m_Localized: 'MUSIC VOLUME:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 536356671197184
+    m_Localized: SELECT DIFFICULTY
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1606224329838592
+    m_Localized: GAME PAUSED
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1606252012244992
+    m_Localized: RESUME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2313067188457472
+    m_Localized: 'SUBTITLES:'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2562338437468160
+    m_Localized: RANKING
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2601326221201408
+    m_Localized: SCORE RANKINGS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2601328100249600
+    m_Localized: RANK
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2601331417944064
+    m_Localized: NAME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2601333267632128
+    m_Localized: SCORE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2605787194855424
+    m_Localized: GAME OVER
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2605904576647168
+    m_Localized: SAVE SCORE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2613421864128512
+    m_Localized: (YOUR SCORE WILL BE LOST)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2619351934701568
+    m_Localized: HIGH SCORE!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2667376556118016
+    m_Localized: DIFFICULTY BONUS
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2667380809142272
+    m_Localized: FINAL SCORE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2667382889517056
+    m_Localized: PLEASE WRITE A NAME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2667385221550080
+    m_Localized: PLEASE SET A 4-DIGIT NAME
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2668723846254592
+    m_Localized: RESET SCORE
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

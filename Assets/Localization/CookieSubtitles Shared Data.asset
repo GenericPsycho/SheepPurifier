@@ -1,0 +1,388 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: CookieSubtitles Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: CookieSubtitles
+  m_TableCollectionNameGuidString: fc3a9d7bf5acfe040ac8cc43aead8ff8
+  m_Entries:
+  - m_Id: 84959580393472
+    m_Key: burningSpiceDefault1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84921726799872
+    m_Key: burningSpiceDefault2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84998000218112
+    m_Key: burningSpiceDefault3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84954077466624
+    m_Key: burningSpiceDefeat1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84998767775744
+    m_Key: burningSpiceDefeat2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84999560499200
+    m_Key: burningSpiceDefeat3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84952835952640
+    m_Key: burningSpiceVictory1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85000424525824
+    m_Key: burningSpiceVictory2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85002131607552
+    m_Key: burningSpiceVictory3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110685935374336
+    m_Key: darkCacaoDefault1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110687873142784
+    m_Key: darkCacaoDefault2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110689525698560
+    m_Key: darkCacaoDefault3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110692574957568
+    m_Key: darkCacaoDefeat1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110694525308928
+    m_Key: darkCacaoDefeat2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110697230635008
+    m_Key: darkCacaoDefeat3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110697947860992
+    m_Key: darkCacaoVictory1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110698648309760
+    m_Key: darkCacaoVictory2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110699457810432
+    m_Key: darkCacaoVictory3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84917423443968
+    m_Key: eternalSugarDefault1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84968690421760
+    m_Key: eternalSugarDefault2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84971211198464
+    m_Key: eternalSugarDefault3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84919214411776
+    m_Key: eternalSugarDefeat1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84972469489664
+    m_Key: eternalSugarDefeat2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84973874581504
+    m_Key: eternalSugarDefeat3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84967331467264
+    m_Key: eternalSugarVictory1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84983592783872
+    m_Key: eternalSugarVictory2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84984771383296
+    m_Key: eternalSugarVictory3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110702406406144
+    m_Key: goldenCheeseDefault1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110704688107520
+    m_Key: goldenCheeseDefault2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110708685279232
+    m_Key: goldenCheeseDefault3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110710363000832
+    m_Key: goldenCheeseDefeat1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110712304963584
+    m_Key: goldenCheeseDefeat2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110713546477568
+    m_Key: goldenCheeseDefeat3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110714217566208
+    m_Key: goldenCheeseVictory1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110714888654848
+    m_Key: goldenCheeseVictory2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110715526189056
+    m_Key: goldenCheeseVictory3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110668088610816
+    m_Key: hollyBerryDefault1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110670764576768
+    m_Key: hollyBerryDefault2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110672647819264
+    m_Key: hollyBerryDefault3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110674489118720
+    m_Key: hollyBerryDefeat1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110676510773248
+    m_Key: hollyBerryDefeat2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110678683422720
+    m_Key: hollyBerryDefeat3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110680260481024
+    m_Key: hollyBerryVictory1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110681401331712
+    m_Key: hollyBerryVictory2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110682407964672
+    m_Key: hollyBerryVictory3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84986423939072
+    m_Key: mysticFlourDefault1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85073795485696
+    m_Key: mysticFlourDefault2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85073162145792
+    m_Key: mysticFlourDefault3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84996427354112
+    m_Key: mysticFlourDefeat1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85065478180864
+    m_Key: mysticFlourDefeat2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85072495251456
+    m_Key: mysticFlourDefeat3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84997194911744
+    m_Key: mysticFlourVictory1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85003079520256
+    m_Key: mysticFlourVictory2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85004060987392
+    m_Key: mysticFlourVictory3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110735910506496
+    m_Key: pureVanillaDefault1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110737873440768
+    m_Key: pureVanillaDefault2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110739890900992
+    m_Key: pureVanillaDefault3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110741967081472
+    m_Key: pureVanillaDefeat1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110743925821440
+    m_Key: pureVanillaDefeat2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110745758732288
+    m_Key: pureVanillaDefeat3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110746660507648
+    m_Key: pureVanillaVictory1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110747495174144
+    m_Key: pureVanillaVictory2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110748573110272
+    m_Key: pureVanillaVictory3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 182160461824
+    m_Key: shadowMilkDefault1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3073373900800
+    m_Key: shadowMilkDefault2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3075492024320
+    m_Key: shadowMilkDefault3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39123043487744
+    m_Key: shadowMilkDefeat1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39125149028352
+    m_Key: shadowMilkDefeat2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39127988572160
+    m_Key: shadowMilkDefeat3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39130404491264
+    m_Key: shadowMilkVictory1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39131981549568
+    m_Key: shadowMilkVictory2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 39133676048384
+    m_Key: shadowMilkVictory3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84966391943168
+    m_Key: silentSaltDefault1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84951640576000
+    m_Key: silentSaltDefault2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85069638930432
+    m_Key: silentSaltDefault3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84962080198656
+    m_Key: silentSaltDefeat1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85067122348032
+    m_Key: silentSaltDefeat2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85068590354432
+    m_Key: silentSaltDefeat3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 84960788353024
+    m_Key: silentSaltVictory1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85071803191296
+    m_Key: silentSaltVictory2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85070981107712
+    m_Key: silentSaltVictory3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110719183622144
+    m_Key: whiteLilyDefault1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110721733758976
+    m_Key: whiteLilyDefault2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110723730247680
+    m_Key: whiteLilyDefault3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110725730930688
+    m_Key: whiteLilyDefeat1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110727572230144
+    m_Key: whiteLilyDefeat2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110729287700480
+    m_Key: whiteLilyDefeat3
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110729983954944
+    m_Key: whiteLilyVictory1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110730692792320
+    m_Key: whiteLilyVictory2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 110732504731648
+    m_Key: whiteLilyVictory3
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 3428454567265698075
+  references:
+    version: 2
+    RefIds:
+    - rid: 3428454567265698075
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1762980810139

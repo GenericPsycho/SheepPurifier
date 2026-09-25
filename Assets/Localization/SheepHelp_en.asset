@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: SheepHelp_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: bdb97b1d351a1b04d810aa68b327b23c, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 3125467156480
+    m_Localized: Purify by clicking on it
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3142638637056
+    m_Localized: Purify by hovering the mouse over it
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3144685457408
+    m_Localized: Purify by dragging the Apathy Light to it
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3146895855616
+    m_Localized: Purify by scrolling on it
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3150452625408
+    m_Localized: Purify by dragging out the table
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3169515737088
+    m_Localized: Purify by dragging out the table and letting go
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3171109572608
+    m_Localized: Purify by selecting it
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3172770516992
+    m_Localized: Purify by selecting first, then selecting any other element (sheeps
+      or lanterns)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3174410489856
+    m_Localized: Purify by moving with the arrow keys
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3241901035520
+    m_Localized: Randomly mimics the purify method of every other sheep (needs Truth
+      Light if mimicing Mystic Flour)
+    m_Metadata:
+      m_Items: []
+  - m_Id: 34942660382720
+    m_Localized: Shadow Milk Sheep
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35069777154048
+    m_Localized: Eternal Sugar Sheep
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35071672979456
+    m_Localized: Mystic Flour Sheep
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35073082265600
+    m_Localized: Burning Spice Sheep
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35075112308736
+    m_Localized: Silent Salt Sheep
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35077448536064
+    m_Localized: Hollyberry Sheep
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35079084314624
+    m_Localized: Dark Cacao Sheep
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35080229359616
+    m_Localized: Golden Cheese Sheep
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35081449902080
+    m_Localized: White Lily Sheep
+    m_Metadata:
+      m_Items: []
+  - m_Id: 35082645278720
+    m_Localized: Pure Vanilla Sheep
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []
