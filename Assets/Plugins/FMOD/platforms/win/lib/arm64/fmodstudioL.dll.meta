@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 4c515a1469f147e4a89acee04b4aece6
+guid: c0a6f9fe7a588d1408597a1a541ad97c
 PluginImporter:
   externalObjects: {}
   serializedVersion: 3
@@ -21,7 +21,7 @@ PluginImporter:
         DefaultValueInitialized: true
         OS: Windows
     Win64:
-      enabled: 0
+      enabled: 1
       settings:
         CPU: ARM64
   userData: 
