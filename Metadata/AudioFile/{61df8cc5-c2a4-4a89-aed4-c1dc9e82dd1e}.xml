@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="AudioFile" id="{61df8cc5-c2a4-4a89-aed4-c1dc9e82dd1e}">
+		<property name="assetPath">
+			<value>voice-EN/eternalsugar_victory3.ogg</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>1</value>
+		</property>
+		<property name="length">
+			<value>2.3875510204081634</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{d4cafdd6-5ecc-4551-a60c-22b6ae1885fc}</destination>
+		</relationship>
+	</object>
+</objects>

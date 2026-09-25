@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="AudioFile" id="{f2b92848-d167-4039-a9a8-bdad12b9ed60}">
+		<property name="assetPath">
+			<value>voice-EN/darkcacao_victory1.ogg</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>1</value>
+		</property>
+		<property name="length">
+			<value>2.7432426303854873</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{d4cafdd6-5ecc-4551-a60c-22b6ae1885fc}</destination>
+		</relationship>
+	</object>
+</objects>

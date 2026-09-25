@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="AudioFile" id="{367bdd35-259f-499f-b8da-246ae1ced3fb}">
+		<property name="assetPath">
+			<value>sfx/gauge_up.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.10222222222222223</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{d4cafdd6-5ecc-4551-a60c-22b6ae1885fc}</destination>
+		</relationship>
+	</object>
+</objects>

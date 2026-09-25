@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="AudioFile" id="{aafbeab8-7486-479d-a8c2-89c480458f9c}">
+		<property name="assetPath">
+			<value>voice-EN/silentsalt_default1.ogg</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>1</value>
+		</property>
+		<property name="length">
+			<value>1.5875736961451248</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{d4cafdd6-5ecc-4551-a60c-22b6ae1885fc}</destination>
+		</relationship>
+	</object>
+</objects>

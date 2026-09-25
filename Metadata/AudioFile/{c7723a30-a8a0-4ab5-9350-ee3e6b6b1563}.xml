@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="AudioFile" id="{c7723a30-a8a0-4ab5-9350-ee3e6b6b1563}">
+		<property name="assetPath">
+			<value>voice-KR/beoningsupaisu_default2.ogg</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>1</value>
+		</property>
+		<property name="length">
+			<value>2.7109297052154195</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{d4cafdd6-5ecc-4551-a60c-22b6ae1885fc}</destination>
+		</relationship>
+	</object>
+</objects>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="ParameterPreset" id="{890383de-dc96-4fce-a8f4-a7344b90f72a}">
+		<property name="name">
+			<value>cookieID</value>
+		</property>
+		<relationship name="folder">
+			<destination>{174ac796-3223-4eac-9392-4641f5d1d98e}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{e552373a-bd99-401d-8407-d341400b32f8}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{e552373a-bd99-401d-8407-d341400b32f8}">
+		<property name="parameterType">
+			<value>1</value>
+		</property>
+		<property name="maximum">
+			<value>10</value>
+		</property>
+		<property name="isGlobal">
+			<value>true</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+		<property name="isExposedRecursively">
+			<value>false</value>
+		</property>
+	</object>
+</objects>

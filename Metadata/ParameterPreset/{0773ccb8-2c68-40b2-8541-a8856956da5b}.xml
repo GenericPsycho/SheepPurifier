@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="ParameterPreset" id="{0773ccb8-2c68-40b2-8541-a8856956da5b}">
+		<property name="name">
+			<value>musicVolume</value>
+		</property>
+		<relationship name="folder">
+			<destination>{174ac796-3223-4eac-9392-4641f5d1d98e}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{55424d5a-0cd1-4c8a-a790-181860e85f64}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{55424d5a-0cd1-4c8a-a790-181860e85f64}">
+		<property name="isGlobal">
+			<value>true</value>
+		</property>
+		<property name="initialValue">
+			<value>1</value>
+		</property>
+		<property name="isExposedRecursively">
+			<value>false</value>
+		</property>
+	</object>
+</objects>
