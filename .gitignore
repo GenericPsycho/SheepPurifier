@@ -44,6 +44,10 @@
 
 # Visual Studio cache directory
 .vs/
+.vscode/
+
+# FMOD cache directory
+.cache/
 
 # Gradle cache directory
 .gradle/
