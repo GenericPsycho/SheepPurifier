@@ -1960,6 +1960,26 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5603773057734621279, guid: 154323a2a3f6581469c23c5f590e75a1, type: 3}
+      propertyPath: <MusicDebug>k__BackingField.Path
+      value: event:/music/debugmenu
+      objectReference: {fileID: 0}
+    - target: {fileID: 5603773057734621279, guid: 154323a2a3f6581469c23c5f590e75a1, type: 3}
+      propertyPath: <MusicDebug>k__BackingField.Guid.Data1
+      value: 1169731783
+      objectReference: {fileID: 0}
+    - target: {fileID: 5603773057734621279, guid: 154323a2a3f6581469c23c5f590e75a1, type: 3}
+      propertyPath: <MusicDebug>k__BackingField.Guid.Data2
+      value: 1084013874
+      objectReference: {fileID: 0}
+    - target: {fileID: 5603773057734621279, guid: 154323a2a3f6581469c23c5f590e75a1, type: 3}
+      propertyPath: <MusicDebug>k__BackingField.Guid.Data3
+      value: 331212461
+      objectReference: {fileID: 0}
+    - target: {fileID: 5603773057734621279, guid: 154323a2a3f6581469c23c5f590e75a1, type: 3}
+      propertyPath: <MusicDebug>k__BackingField.Guid.Data4
+      value: -404449128
+      objectReference: {fileID: 0}
     - target: {fileID: 8408444661015491461, guid: 154323a2a3f6581469c23c5f590e75a1, type: 3}
       propertyPath: m_Name
       value: FMODController
