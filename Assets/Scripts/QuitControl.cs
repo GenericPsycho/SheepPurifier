@@ -7,8 +7,12 @@ public class QuitControl : MonoBehaviour
     public bool deleteScore;
     string scene;
     Animator anim;
+    private SaveController save;
+
     void Start()
     {
+        GameObject control = GameObject.Find("Controller");
+        save = control.GetComponent<SaveController>();
         anim = GetComponent<Animator>();
     }
 
@@ -25,7 +29,7 @@ public class QuitControl : MonoBehaviour
             StartCoroutine(quit());
         else
         {
-            PrefControl.instance.WipeScore();
+            save.deleteSave("highscore");
             closeWindow();
         }
     }
@@ -42,14 +46,15 @@ public class QuitControl : MonoBehaviour
             GameObject traQ = Instantiate(fadeGame, new Vector3(0.0f, 0.0f, 0.0f), Quaternion.identity);
             traQ.transform.SetParent(GameObject.FindGameObjectWithTag("Canvas").transform, false);
             yield return new WaitForSecondsRealtime(0.25f);
-            Application.Quit();
             Debug.Log("Quitting...");
+            Application.Quit();
         }
         else
         {
             GameObject tra = Instantiate(fadeScene, new Vector3(0.0f, 0.0f, 0.0f), Quaternion.identity);
             tra.transform.SetParent(GameObject.FindGameObjectWithTag("Canvas").transform, false);
             tra.GetComponent<TransitionControl>().SetSceneString(scene);
+            save.deleteSave("gametemp");
             yield return null;
         }
     }

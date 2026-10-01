@@ -19,11 +19,19 @@ public class DifficultyControl : MonoBehaviour
     bool playSound;
 
     Animator anim;
+    private SaveController save;
+    private int dif = 0, ran = 0, cook = 0;
+    private float time = 0;
+
     void Start()
     {
+        GameObject control = GameObject.Find("Controller");
+        save = control.GetComponent<SaveController>();
+
         StartCoroutine(Starting());
         anim = GetComponent<Animator>();
-        slid.value = PrefControl.instance.GetInt("UsedDif", 1);
+        slid.value = save.GetConfig_LastDif();
+        dif = save.GetConfig_LastDif();
         SetDifficulty();
     }
 
@@ -35,7 +43,6 @@ public class DifficultyControl : MonoBehaviour
 
     public void SetDifficulty()
     {
-        PrefControl.instance.SetInt("UsedDif", Mathf.RoundToInt(slid.value));
         Color[] txtC = new Color[4]
         {
             Color.green,
@@ -67,8 +74,6 @@ public class DifficultyControl : MonoBehaviour
 
     public void SetDifVal(int val)
     {
-        int ran = 0, cook = 0;
-        float time = 0;
         switch(val)
         {
             case 0:
@@ -92,13 +97,13 @@ public class DifficultyControl : MonoBehaviour
                 time = timeSetting[3];
                 break;
         }
-        PrefControl.instance.SetInt("Difficulty", ran);
-        PrefControl.instance.SetInt("CookieChance", cook);
-        PrefControl.instance.SetFloat("GameTime", time);
+        save.setLastDifficulty(val);
+        dif = Mathf.RoundToInt(slid.value);
     }
 
     public void StartGame()
     {
+        save.SaveGameTemp(dif, ran, cook, time);
         FMODController.instance.PlayOneShot(FMODController.instance.ButtonPress, this.transform.position);
         GameObject tra = Instantiate(transition, new Vector3(0.0f, 0.0f, 0.0f), Quaternion.identity);
         tra.transform.SetParent(GameObject.FindGameObjectWithTag("Canvas").transform, false);

@@ -28,12 +28,17 @@ public class GameController : MonoBehaviour
     private GameObject checkTable, cookieOID, pauseID;
     private bool completeTrigger, gameStarted, canToasty, isChallenge, useCookieTime, isPaused, canPause, canDrain, canUnpause = true;
     private bool[] checkSheeps;
-    private int pointsTotal = 0, challengeID = -1, tablecount = 0;
+    public int pointsTotal = 0, challengeID = -1, tablecount = 0;
+
+    private SaveController save;
 
     void Start()
     {
+        GameObject control = GameObject.Find("Controller");
+        save = control.GetComponent<SaveController>();
+
         endgameBarrier.SetActive(false);
-        time = PrefControl.instance.GetFloat("GameTime", 0.0f);
+        time = save.GetGame_Time();
         setTimeText(Mathf.FloorToInt(time / 60), Mathf.FloorToInt(time % 60));
         countdown.SetActive(false);
         checkTable = GameObject.Find("DebugMenu");
@@ -78,11 +83,11 @@ public class GameController : MonoBehaviour
         if (time > 0.0f)
         {
             float deduction = cookieOID != null ? 1.5f : 1.0f;
-            if(PrefControl.instance.GetInt("CookieChance", 0) > 50)
+            if(save.GetGame_Chance(true) > 50)
                 deduction = cookieOID != null ? 2.5f : 1.0f;
             time -= (Time.deltaTime * deduction);
         }
-        else if(time < 0.0f)
+        else if(time <= 0.0f)
         {
             time = 0.0f;
             gameStarted = false;
@@ -92,7 +97,7 @@ public class GameController : MonoBehaviour
             else
                 summonGameOver();
         }
-        timeDisplay.color = (time < PrefControl.instance.GetFloat("GameTime", 0.0f) / 4) ? Color.red : Color.green;
+        timeDisplay.color = (time < save.GetGame_Time() / 4) ? Color.red : Color.green;
         setTimeText(Mathf.FloorToInt(time / 60), Mathf.FloorToInt(time % 60));
     }
     public void PauseGame(bool state)
@@ -108,7 +113,7 @@ public class GameController : MonoBehaviour
         {
             sheeps[i].GetComponent<SheepController>().setChallenge(isChallenge, challengeID);
             checkSheeps[i] = sheeps[i].GetComponent<SheepController>().getPure();
-            sheeps[i].GetComponent<SheepController>().setDifficultyChance(PrefControl.instance.GetInt("Difficulty", 1));
+            sheeps[i].GetComponent<SheepController>().setDifficultyChance(save.GetGame_Chance(false));
             counter = checkSheeps[i] ? counter + 1 : counter - 1;
             if (debugTable)
             {
@@ -130,9 +135,19 @@ public class GameController : MonoBehaviour
         return isPaused;
     }
 
+    public void SetPaused(bool _p)
+    {
+        canPause = _p;
+    }
+
     public int GetScore()
     {
         return pointsTotal;
+    }
+
+    public int GetTables()
+    {
+        return tablecount;
     }
 
     public void SetChallenge(bool b, int i)
@@ -154,10 +169,11 @@ public class GameController : MonoBehaviour
 
     private void summonGameOver()
     {
+        canPause = false;
         Time.timeScale = 0;
         GameObject p = Instantiate(gameOverPrefab, new Vector3(0.0f, 0.0f, 0.0f), Quaternion.identity);
         p.transform.SetParent(GameObject.FindGameObjectWithTag("Canvas").transform, false);    
-        p.gameObject.GetComponent<GameOverController>().SetValues(pointsTotal);
+        p.gameObject.GetComponent<GameOverController>().SetValues(pointsTotal, tablecount - 1, save.GetGame_Dif());
     }
 
     private void summonToasty()
@@ -190,7 +206,7 @@ public class GameController : MonoBehaviour
         if(tablecount > 0 && tablecount % extraTimeTable == 0)
             StartCoroutine(moreTime(extraTime));
         tablecount++;
-        if(Random.Range(0, 99) < PrefControl.instance.GetInt("CookieChance", 0))
+        if(Random.Range(0, 99) < save.GetGame_Chance(true))
             summonCookie();
         //tableDisplay.text = "TABLE " + tablecount;
         //tableDisplay.color = cookieOID != null ? Color.yellow : Color.green;
@@ -282,5 +298,10 @@ public class GameController : MonoBehaviour
             pauseID = null;
         }
         Time.timeScale = state ? 0 : 1;
+    }
+
+    public void forceEnd()
+    {
+        time = 0.0f;
     }
 }

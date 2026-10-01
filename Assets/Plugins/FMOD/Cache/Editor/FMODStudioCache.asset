@@ -146,8 +146,8 @@ MonoBehaviour:
   Parameters:
   - {fileID: -1705364962417537265}
   - {fileID: -2708204316266519094}
-  - {fileID: 6444017073565636528}
   - {fileID: -225842789597261732}
+  - {fileID: -5886208460229611087}
   MinDistance: 1
   MaxDistance: 20
   Length: 110600
@@ -247,6 +247,30 @@ MonoBehaviour:
   IsGlobal: 1
   Labels: []
   Exists: 1
+--- !u!114 &-6608681667344388454
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/voiceDefeat/voiceVolume
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorParamRef
+  Name: voiceVolume
+  StudioPath: 
+  Min: 0
+  Max: 1
+  Default: 1
+  ID:
+    data1: 329230677
+    data2: 717957961
+  Type: 0
+  IsGlobal: 1
+  Labels: []
+  Exists: 1
 --- !u!114 &-6532593021253455600
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -262,34 +286,10 @@ MonoBehaviour:
   Path: ../SheepPurifierFMOD/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639259410352158379
+  lastModified: 639264030352059844
   FileSizes:
   - Name: Desktop
-    Value: 1734
-  Exists: 1
---- !u!114 &-6312242417344152203
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
-  m_Name: parameter:/voiceVictory/sfxVolume
-  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorParamRef
-  Name: sfxVolume
-  StudioPath: 
-  Min: 0
-  Max: 1
-  Default: 1
-  ID:
-    data1: 3717602840
-    data2: 1668918701
-  Type: 0
-  IsGlobal: 1
-  Labels: []
+    Value: 1776
   Exists: 1
 --- !u!114 &-6136985332658596652
 MonoBehaviour:
@@ -319,6 +319,30 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &-5886208460229611087
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/voiceDefault/voiceVolume
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorParamRef
+  Name: voiceVolume
+  StudioPath: 
+  Min: 0
+  Max: 1
+  Default: 1
+  ID:
+    data1: 329230677
+    data2: 717957961
+  Type: 0
+  IsGlobal: 1
+  Labels: []
+  Exists: 1
 --- !u!114 &-4933087158029133027
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -371,6 +395,30 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &-4178099019984936842
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/voiceVictory/voiceVolume
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorParamRef
+  Name: voiceVolume
+  StudioPath: 
+  Min: 0
+  Max: 1
+  Default: 1
+  ID:
+    data1: 329230677
+    data2: 717957961
+  Type: 0
+  IsGlobal: 1
+  Labels: []
+  Exists: 1
 --- !u!114 &-3810728878119751399
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -395,6 +443,30 @@ MonoBehaviour:
   IsGlobal: 1
   Labels: []
   Exists: 1
+--- !u!114 &-3441659732269556291
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/voiceVolume
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorParamRef
+  Name: voiceVolume
+  StudioPath: parameter:/voiceVolume
+  Min: 0
+  Max: 1
+  Default: 1
+  ID:
+    data1: 329230677
+    data2: 717957961
+  Type: 0
+  IsGlobal: 1
+  Labels: []
+  Exists: 1
 --- !u!114 &-3003088676371521399
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -410,10 +482,10 @@ MonoBehaviour:
   Path: ../SheepPurifierFMOD/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639259410351813930
+  lastModified: 639264030352039874
   FileSizes:
   - Name: Desktop
-    Value: 1824
+    Value: 1988
   Exists: 1
 --- !u!114 &-2795370163645055295
 MonoBehaviour:
@@ -708,11 +780,12 @@ MonoBehaviour:
   - {fileID: -1427048958862259060}
   - {fileID: 3984141964078559381}
   - {fileID: 6344018600524790595}
+  - {fileID: -3441659732269556291}
   MasterBanks:
   - {fileID: -3003088676371521399}
   StringsBanks:
   - {fileID: -6532593021253455600}
-  cacheTime: 639259410410942430
+  cacheTime: 639264030353696027
   cacheVersion: 131637
 --- !u!114 &266767531375080039
 MonoBehaviour:
@@ -739,9 +812,9 @@ MonoBehaviour:
   IsOneShot: 1
   Parameters:
   - {fileID: 6995774412404494965}
-  - {fileID: 1925526032956734938}
   - {fileID: 3592950439340068449}
   - {fileID: -8187538825251370951}
+  - {fileID: -6608681667344388454}
   MinDistance: 1
   MaxDistance: 20
   Length: 108650
@@ -797,30 +870,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
---- !u!114 &1925526032956734938
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
-  m_Name: parameter:/voiceDefeat/sfxVolume
-  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorParamRef
-  Name: sfxVolume
-  StudioPath: 
-  Min: 0
-  Max: 1
-  Default: 1
-  ID:
-    data1: 3717602840
-    data2: 1668918701
-  Type: 0
-  IsGlobal: 1
-  Labels: []
-  Exists: 1
 --- !u!114 &2972661816463489324
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -848,7 +897,7 @@ MonoBehaviour:
   - {fileID: 5070421071660764070}
   - {fileID: -1406313567755073414}
   - {fileID: 8346639947993666521}
-  - {fileID: -6312242417344152203}
+  - {fileID: -4178099019984936842}
   MinDistance: 1
   MaxDistance: 20
   Length: 109850
@@ -915,10 +964,10 @@ MonoBehaviour:
   Path: ../SheepPurifierFMOD/Build/Desktop/sfx.bank
   Name: sfx
   StudioPath: bank:/sfx
-  lastModified: 639259410410942430
+  lastModified: 639264030353696027
   FileSizes:
   - Name: Desktop
-    Value: 3876864
+    Value: 3900480
   Exists: 1
 --- !u!114 &4500482720529723550
 MonoBehaviour:
@@ -1055,7 +1104,7 @@ MonoBehaviour:
   Path: ../SheepPurifierFMOD/Build/Desktop/music.bank
   Name: music
   StudioPath: bank:/music
-  lastModified: 639259410393787954
+  lastModified: 639264027368666222
   FileSizes:
   - Name: Desktop
     Value: 5028480
@@ -1109,30 +1158,6 @@ MonoBehaviour:
     data1: 1314938327
     data2: 2979841965
   Type: 1
-  IsGlobal: 1
-  Labels: []
-  Exists: 1
---- !u!114 &6444017073565636528
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
-  m_Name: parameter:/voiceDefault/sfxVolume
-  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorParamRef
-  Name: sfxVolume
-  StudioPath: 
-  Min: 0
-  Max: 1
-  Default: 1
-  ID:
-    data1: 3717602840
-    data2: 1668918701
-  Type: 0
   IsGlobal: 1
   Labels: []
   Exists: 1

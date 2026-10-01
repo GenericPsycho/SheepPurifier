@@ -144,7 +144,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 2667376556118016
-    m_Localized: BONUS DE DIFICULTAD
+    m_Localized: BONUS DE TABLEROS
     m_Metadata:
       m_Items: []
   - m_Id: 2667380809142272
@@ -161,6 +161,10 @@ MonoBehaviour:
       m_Items: []
   - m_Id: 2668723846254592
     m_Localized: BORRAR PUNTAJES
+    m_Metadata:
+      m_Items: []
+  - m_Id: 111763991706734592
+    m_Localized: 'VOCES:'
     m_Metadata:
       m_Items: []
   references:

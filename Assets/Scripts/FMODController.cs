@@ -105,23 +105,37 @@ public class FMODController : MonoBehaviour
 
     public float GetMusicVolume()
     {
-        return PrefControl.instance.GetFloat("MusicVol", 1.0f);
+        float vol = 0.0f;
+        RuntimeManager.StudioSystem.getParameterByName("musicVolume", out vol);
+        return vol;
     }
 
     public float GetSFXVolume()
     {
-        return PrefControl.instance.GetFloat("SFXVol", 1.0f);
+        float vol = 0.0f;
+        RuntimeManager.StudioSystem.getParameterByName("sfxVolume", out vol);
+        return vol;
+    }
+
+    public float GetVoiceVolume()
+    {
+        float vol = 0.0f;
+        RuntimeManager.StudioSystem.getParameterByName("voiceVolume", out vol);
+        return vol;
     }
 
     public void SetMusicVolume(float vol)
     {
-        PrefControl.instance.SetFloat("MusicVol", vol);
         SetParameter("musicVolume", vol);
     }
 
     public void SetSFXVolume(float vol)
     {
-        PrefControl.instance.SetFloat("SFXVol", vol);
         SetParameter("sfxVolume", vol);
+    }
+
+    public void SetVoiceVolume(float vol)
+    {
+        SetParameter("voiceVolume", vol);
     }
 }

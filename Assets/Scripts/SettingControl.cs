@@ -8,11 +8,12 @@ using TMPro;
 
 public class SettingControl : MonoBehaviour
 {
+    private SaveController save;
     public RectTransform helpContent, settingContent;
     public Image barrier;
     public Button back;
     public TMP_Dropdown langSel;
-    public Slider music, sfx;
+    public Slider music, sfx, voice;
     public Toggle subsel;
     public GameObject[] menuOnly;
     bool changeL;
@@ -21,6 +22,9 @@ public class SettingControl : MonoBehaviour
 
     void Start()
     {
+        GameObject control = GameObject.Find("Controller");
+        save = control.GetComponent<SaveController>();
+
         anim = GetComponent<Animator>();
         scroll = GetComponent<ScrollRect>();
         back.gameObject.SetActive(false);
@@ -28,8 +32,9 @@ public class SettingControl : MonoBehaviour
         StartCoroutine(SetContent());
         music.value = FMODController.instance.GetMusicVolume();
         sfx.value = FMODController.instance.GetSFXVolume();
-        langSel.value = PrefControl.instance.GetInt("LangSelect", 0);
-        subsel.isOn = PrefControl.instance.GetBool("Subtitles", true);
+        voice.value = FMODController.instance.GetVoiceVolume();
+        langSel.value = save.GetConfig_Lan();
+        subsel.isOn = save.GetConfig_Sub();
 
         GameObject player = GameObject.FindGameObjectWithTag("Player");
         for(int i = 0; i < menuOnly.Length; i++)
@@ -74,9 +79,9 @@ public class SettingControl : MonoBehaviour
         FMODController.instance.SetSFXVolume(sfx.value);
     }
 
-    public void SetSubtitles()
+    public void SetVoiceVolume()
     {
-        PrefControl.instance.SetBool("Subtitles", subsel.isOn);
+        FMODController.instance.SetVoiceVolume(voice.value);
     }
 
     public void FormatScore(GameObject summon)
@@ -99,7 +104,7 @@ public class SettingControl : MonoBehaviour
 
     private IEnumerator Closing()
     {
-        PrefControl.instance.Save();
+        save.SaveSettings(music.value, sfx.value, voice.value, langSel.value, subsel.isOn, save.GetConfig_LastDif());
         helpContent.gameObject.SetActive(false);
         anim.SetTrigger("Exit");
         yield return new WaitForSecondsRealtime(0.35f);
@@ -114,7 +119,6 @@ public class SettingControl : MonoBehaviour
         yield return LocalizationSettings.InitializationOperation;
         LocalizationSettings.SelectedLocale = LocalizationSettings.AvailableLocales.Locales[_localeID];
         FMODController.instance.SetParameter("useKorean", _localeID == 1 ? 1 : 0);
-        PrefControl.instance.SetInt("LangSelect", _localeID);
         yield return new WaitForSecondsRealtime(0.5f);
         Destroy(fade.gameObject);
     }

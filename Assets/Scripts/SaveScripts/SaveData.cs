@@ -1,25 +1,20 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 
-public class SaveData
+public class ConfigData
 {
-    public string rank_name;
-    public float volume_music, volume_sfx;
-    public int language, rank_score;
+    public float volume_music, volume_sfx, volume_voice;
+    public int language, lastused;
     public bool subtitles;
+}
 
-    public SettingData(float music, float sfx, int lang, bool sub)
-    {
-        this.volume_music = music;
-        this.volume_sfx = sfx;
-        this.language = lang;
-        this.subtitles = sub;
-    }
+public class ScoreData
+{
+    public string[] playername;
+    public int[] highscore;
+}
 
-    public RankData(string name, int score)
-    {
-        this.rank_name = name;
-        this.rank_score = score;
-    }
+public class GameData
+{
+    public int difficulty, sheepchance, cookiechance;
+    public float gametime;
 }

@@ -153,6 +153,10 @@ MonoBehaviour:
     m_Key: formatScore
     m_Metadata:
       m_Items: []
+  - m_Id: 111763991706734592
+    m_Key: VolVoice
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

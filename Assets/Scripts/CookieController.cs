@@ -22,8 +22,13 @@ public class CookieController : MonoBehaviour
     private GameObject subTL;
     private bool subTLWait, subActive;
 
+    private SaveController save;
+
     void Start()
     {
+        GameObject control = GameObject.Find("Controller");
+        save = control.GetComponent<SaveController>();
+
         if(!debugMode)
         {
             SetID(Random.Range(0, 10));
@@ -38,7 +43,7 @@ public class CookieController : MonoBehaviour
     
     void Update()
     {
-        subActive = PrefControl.instance.GetBool("Subtitles", true);
+        subActive = save.GetConfig_Sub();
         if (subTLWait && subTL != null && getAudioState(voiceMode))
         {
             if(voiceMode == 1)
@@ -161,10 +166,11 @@ public class CookieController : MonoBehaviour
 
     private IEnumerator CookieWin()
     {
+        GameObject.FindGameObjectWithTag("Player").GetComponent<GameController>().SetPaused(false);
         Time.timeScale = 0;
         GameObject p = Instantiate(gameOver, new Vector3(0.0f, 0.0f, 0.0f), Quaternion.identity);
         p.transform.SetParent(GameObject.FindGameObjectWithTag("Canvas").transform, false);
-        p.gameObject.GetComponent<GameOverController>().SetValues(GameObject.FindGameObjectWithTag("Player").GetComponent<GameController>().GetScore());
+        p.gameObject.GetComponent<GameOverController>().SetValues(GameObject.FindGameObjectWithTag("Player").GetComponent<GameController>().GetScore(), (GameObject.FindGameObjectWithTag("Player").GetComponent<GameController>().GetTables()) - 1, save.GetGame_Dif());
         yield return null;
     }
 

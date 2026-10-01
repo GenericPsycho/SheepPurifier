@@ -144,7 +144,7 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 2667376556118016
-    m_Localized: DIFFICULTY BONUS
+    m_Localized: BOARD BONUS
     m_Metadata:
       m_Items: []
   - m_Id: 2667380809142272
@@ -161,6 +161,10 @@ MonoBehaviour:
       m_Items: []
   - m_Id: 2668723846254592
     m_Localized: RESET SCORE
+    m_Metadata:
+      m_Items: []
+  - m_Id: 111763991706734592
+    m_Localized: 'VOICE VOLUME:'
     m_Metadata:
       m_Items: []
   references:

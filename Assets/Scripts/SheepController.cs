@@ -8,14 +8,18 @@ public class SheepController : MonoBehaviour
     public GameObject fadePrefab;
     public GameObject pointsPrefab; 
 
-
     [Header("Others")]
     public GameObject sheepDefault;
     public GameObject sheepOutline;
     private int sheepID, points, otherSheeps, recorruptChance, cookieID = -1;
     private bool isRandom, isPure, pureReader, tableReset, challenge;
+
+    private SaveController save;
     void Start()
     {
+        GameObject control = GameObject.Find("Controller");
+        save = control.GetComponent<SaveController>();
+
         GameObject[] sheepcount = GameObject.FindGameObjectsWithTag("Sheep");
         otherSheeps = sheepcount.Length;
         isPure = true;
@@ -97,7 +101,7 @@ public class SheepController : MonoBehaviour
 
     public void setID(int i)
     {
-        if(challenge && cookieID != -1 && Random.Range(0, 99) < (PrefControl.instance.GetInt("CookieChance", 0) + 0.05))
+        if(challenge && cookieID != -1 && Random.Range(0, 99) < (save.GetGame_Chance(true) + 0.05))
         {
             i = cookieID;
         }

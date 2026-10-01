@@ -6,8 +6,13 @@ public class GameOverController : MonoBehaviour
     public GameObject highScore, saveScore, warning, fadeScene;
     public TMP_Text score, bonus, total;
     int totalscore;
+    private SaveController save;
+
     void Start()
     {
+        GameObject control = GameObject.Find("Controller");
+        save = control.GetComponent<SaveController>();
+
         highScore.SetActive(false);
         saveScore.SetActive(false);
         warning.SetActive(false);
@@ -25,7 +30,7 @@ public class GameOverController : MonoBehaviour
             warning.SetActive(true);
         else
         {
-            PrefControl.instance.SaveScore(name, totalscore);
+            save.SaveHighscore(name, totalscore);
             QuitToMenu();
         }
     }
@@ -39,16 +44,38 @@ public class GameOverController : MonoBehaviour
     {
         GameObject tra = Instantiate(fadeScene, new Vector3(0.0f, 0.0f, 0.0f), Quaternion.identity);
         tra.transform.SetParent(GameObject.FindGameObjectWithTag("Canvas").transform, false);
+        save.deleteSave("gametemp");
         tra.GetComponent<TransitionControl>().SetSceneString("MainMenu");
     }
 
-    public void SetValues(int getScore)
+    public void SetValues(int getScore, int getTables, int dif)
     {
-        highScore.SetActive(getScore > PrefControl.instance.GetHighScore());
-        int bonusScore = (1500 * (PrefControl.instance.GetInt("UsedDif", 1) + 1));
-        totalscore = getScore + bonusScore;
+        float difFactor = 1.0f;
+        switch(dif)
+        {
+            case 0:
+                difFactor = 16.0f;
+                break;
+            case 1:
+                difFactor = 8.0f;
+                break;
+            case 2:
+                difFactor = 4.0f;
+                break;
+            case 3:
+                difFactor = 2.0f;
+                break;
+        }
+        float bonusScore = (100 * (Mathf.Round(getTables) * (Mathf.Round(getTables) / difFactor)));
+        totalscore = getScore + Mathf.FloorToInt(bonusScore);
+        highScore.SetActive(isHighscore(totalscore));
         score.text = getScore.ToString();
-        bonus.text = bonusScore.ToString();
+        bonus.text = (getTables.ToString() + " (+" + Mathf.FloorToInt(bonusScore).ToString() + ")");
         total.text = totalscore.ToString();
+    }
+
+    private bool isHighscore(int score)
+    {
+        return false;
     }
 }

@@ -204,6 +204,7 @@ GameObject:
   m_Component:
   - component: {fileID: 93856953}
   - component: {fileID: 93856954}
+  - component: {fileID: 93856955}
   m_Layer: 5
   m_Name: Controller
   m_TagString: Untagged
@@ -244,6 +245,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MenuController
   onMenu: 1
   anim: {fileID: 0}
+--- !u!114 &93856955
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 93856952}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 166eb7f944b39c4479b59925909f4713, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveController
 --- !u!1 &101217918
 GameObject:
   m_ObjectHideFlags: 0
@@ -1621,8 +1634,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 49.33, y: 25}
-  m_SizeDelta: {x: 153.85, y: 50}
+  m_AnchoredPosition: {x: 101.38, y: 35.01}
+  m_SizeDelta: {x: 257.95, y: 70.02}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1842047995
 MonoBehaviour:
@@ -1644,7 +1657,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\tv1.1\n\tBy VITAL"
+  m_text: "\t  Demo v1.0\n\t  By G.P. / \"VITAL\"\n\t  December 2025"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: f91f39dd95a260944a18ecb7176cf361, type: 2}
   m_sharedMaterial: {fileID: -7538691149225118837, guid: f91f39dd95a260944a18ecb7176cf361, type: 2}

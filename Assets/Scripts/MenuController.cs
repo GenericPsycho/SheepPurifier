@@ -7,11 +7,16 @@ using System.Collections;
 
 public class MenuController : MonoBehaviour
 {
+    private SaveController save;
     public bool onMenu = true;
     public Animator anim;
     string parent = "Pause";
+
     void Start()
     {
+        GameObject control = GameObject.Find("Controller");
+        save = control.GetComponent<SaveController>();
+
         anim = GetComponent<Animator>();
         if(onMenu)
         {
@@ -41,11 +46,8 @@ public class MenuController : MonoBehaviour
 
     void startupSet()
     {
+        save.LoadConfig();
+        save.deleteSave("gametemp");
         Time.timeScale = 1;
-        int lang = PrefControl.instance.GetInt("LangSelect", 0);
-        LocalizationSettings.SelectedLocale = LocalizationSettings.AvailableLocales.Locales[lang];
-        FMODController.instance.SetParameter("useKorean", lang == 1 ? 1 : 0);
-        FMODController.instance.SetMusicVolume(PrefControl.instance.GetFloat("MusicVol", 1.0f));
-        FMODController.instance.SetSFXVolume(PrefControl.instance.GetFloat("SFXVol", 1.0f));
     }
 }
