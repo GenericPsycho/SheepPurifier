@@ -56,8 +56,8 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 3241901035520
-    m_Localized: Randomly mimics the purify method of every other sheep (needs Truth
-      Light if mimicing Mystic Flour)
+    m_Localized: Randomly mimics the purify method of every other sheep, depending
+      on its eye colours
     m_Metadata:
       m_Items: []
   - m_Id: 34942660382720

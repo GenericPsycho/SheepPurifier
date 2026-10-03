@@ -1,22 +1,13 @@
 fileFormatVersion: 2
-guid: d6aead9869c7c27408cb14534d3c71e6
+guid: bf98d6972796d6d40aa32ecd9b886d64
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 5655008953473490226
-    second: Sheep_Deceit1_0
+      213: 4137813309671553074
+    second: sheep_Skin_0
   - first:
-      213: 6459756596726641986
-    second: Sheep_Deceit1_1
-  - first:
-      213: -322274738615343134
-    second: Sheep_Deceit1_2
-  - first:
-      213: -6652178198610248565
-    second: Sheep_Deceit1_3
-  - first:
-      213: 5372374183594967460
-    second: Sheep_Deceit1_4
+      213: -5904214977016722237
+    second: sheep_Skin_1
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -125,13 +116,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Sheep_Deceit1_0
+      name: sheep_Skin_0
       rect:
         serializedVersion: 2
-        x: 29
-        y: 446
-        width: 125
-        height: 74
+        x: 55
+        y: 470
+        width: 111
+        height: 60
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -140,20 +131,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 23dd0718ea0aa7e40800000000000000
-      internalID: 5655008953473490226
+      spriteID: 2383bd538477c6930800000000000000
+      internalID: 4137813309671553074
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Sheep_Deceit1_1
+      name: sheep_Skin_1
       rect:
         serializedVersion: 2
-        x: 123
-        y: 235
-        width: 534
-        height: 242
+        x: 148
+        y: 260
+        width: 517
+        height: 246
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -162,74 +153,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 245b063466aa5a950800000000000000
-      internalID: 6459756596726641986
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Sheep_Deceit1_2
-      rect:
-        serializedVersion: 2
-        x: 168
-        y: 90
-        width: 142
-        height: 108
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2e720cc25dc078bf0800000000000000
-      internalID: -322274738615343134
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Sheep_Deceit1_3
-      rect:
-        serializedVersion: 2
-        x: 870
-        y: 192
-        width: 122
-        height: 86
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b8cfc315c27bea3a0800000000000000
-      internalID: -6652178198610248565
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Sheep_Deceit1_4
-      rect:
-        serializedVersion: 2
-        x: 427
-        y: 8
-        width: 132
-        height: 103
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4a148ad1bd18e8a40800000000000000
-      internalID: 5372374183594967460
+      spriteID: 3cc8061a2c3001ea0800000000000000
+      internalID: -5904214977016722237
       vertices: []
       indices: 
       edges: []
@@ -248,11 +173,8 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Sheep_Deceit1_0: 5655008953473490226
-      Sheep_Deceit1_1: 6459756596726641986
-      Sheep_Deceit1_2: -322274738615343134
-      Sheep_Deceit1_3: -6652178198610248565
-      Sheep_Deceit1_4: 5372374183594967460
+      sheep_Skin_0: 4137813309671553074
+      sheep_Skin_1: -5904214977016722237
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

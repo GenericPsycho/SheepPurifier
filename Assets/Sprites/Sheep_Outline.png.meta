@@ -3,8 +3,8 @@ guid: 4390d92a4a0673641ad256182717afde
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -2299601563960101200
-    second: Sheep_Outline_0
+      213: 2669633698944168015
+    second: sheep_Outline_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Sheep_Outline_0
+      name: sheep_Outline_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 1088
-        height: 1135
+        width: 1121
+        height: 1166
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0b6b937bf8c2610e0800000000000000
-      internalID: -2299601563960101200
+      spriteID: f40baf174b17c0520800000000000000
+      internalID: 2669633698944168015
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Sheep_Outline_0: -2299601563960101200
+      sheep_Outline_0: 2669633698944168015
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

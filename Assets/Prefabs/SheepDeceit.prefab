@@ -59,14 +59,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.32941177, g: 0.4039216, b: 0.427451, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: d6aead9869c7c27408cb14534d3c71e6, type: 3}
+  m_Sprite: {fileID: 21300000, guid: bf98d6972796d6d40aa32ecd9b886d64, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -90,16 +90,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SheepColor
   sheep: {fileID: 554251435882113681}
   sheepSkin:
-  - {r: 0.5372549, g: 0.82745105, b: 0.9058824, a: 1}
-  - {r: 0.96470594, g: 0.882353, b: 0.9450981, a: 1}
-  - {r: 0.9333334, g: 0.9176471, b: 0.9058824, a: 1}
-  - {r: 0.7803922, g: 0.34901962, b: 0.30980393, a: 1}
   - {r: 0, g: 0, b: 0, a: 1}
-  - {r: 0.8117648, g: 0.48235297, b: 0.30980393, a: 1}
-  - {r: 0.3647059, g: 0.2627451, b: 0.22352943, a: 1}
-  - {r: 0.49411768, g: 0.29411766, b: 0.20000002, a: 1}
-  - {r: 0.7843138, g: 0.7058824, b: 0.5921569, a: 1}
-  - {r: 0.80392164, g: 0.6, b: 0.41960788, a: 1}
+  - {r: 0, g: 0, b: 0, a: 1}
+  - {r: 0, g: 0, b: 0, a: 1}
+  - {r: 0, g: 0, b: 0, a: 1}
+  - {r: 0, g: 0, b: 0, a: 1}
+  - {r: 0, g: 0, b: 0, a: 1}
+  - {r: 0, g: 0, b: 0, a: 1}
+  - {r: 0, g: 0, b: 0, a: 1}
+  - {r: 0, g: 0, b: 0, a: 1}
+  - {r: 0, g: 0, b: 0, a: 1}
+  defaultSkin: {r: 0.32941177, g: 0.4039216, b: 0.427451, a: 1}
+  isEyes: 0
 --- !u!1 &554251435882113681
 GameObject:
   m_ObjectHideFlags: 0
@@ -134,10 +136,9 @@ RectTransform:
   m_Children:
   - {fileID: 5101731856624389274}
   - {fileID: 2236619926070145018}
+  - {fileID: 1894967069180707761}
   - {fileID: 7621028879236072255}
   - {fileID: 1213658262911080843}
-  - {fileID: 1894967069180707761}
-  - {fileID: 6589033987694363028}
   - {fileID: 6025814506811641484}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -160,8 +161,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SheepController
   fadePrefab: {fileID: 2117216392992982830, guid: f31286be3f3c8c344a34f42f0e75e1a9, type: 3}
   pointsPrefab: {fileID: 7235001513660977382, guid: 7772287b846f64746a8eb2b17bd75923, type: 3}
-  sheepDefault: {fileID: 8862595465756386793}
   sheepOutline: {fileID: 2012642669943448059}
+  sheepID: -1
+  points: 0
+  otherSheeps: 0
+  recorruptChance: 0
+  cookieID: -1
 --- !u!114 &6399270753450257765
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -526,7 +531,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -0.0000076293945, y: 0}
+  m_AnchoredPosition: {x: -0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &8222346593089435570
@@ -550,14 +555,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.12941177, g: 0.20392159, b: 0.227451, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 16eebb2c03ef5aa4599c7ea5a1e9d11a, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 4c5deec6c92ea084292c522fd06ff08e, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -581,16 +586,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SheepColor
   sheep: {fileID: 554251435882113681}
   sheepSkin:
-  - {r: 0.015686275, g: 0.003921569, b: 0.3372549, a: 1}
-  - {r: 0.9921569, g: 0.58431375, b: 0.8000001, a: 1}
-  - {r: 0.6392157, g: 0.59607846, b: 0.5411765, a: 1}
-  - {r: 0.34901962, g: 0.10588236, b: 0.07058824, a: 1}
-  - {r: 0.3803922, g: 0.3803922, b: 0.43529415, a: 1}
-  - {r: 0.30588236, g: 0.011764707, b: 0.003921569, a: 1}
-  - {r: 0.011764707, g: 0.003921569, b: 0, a: 1}
-  - {r: 0.16470589, g: 0.07058824, b: 0.039215688, a: 1}
-  - {r: 0.35686275, g: 0.23529413, b: 0.20784315, a: 1}
-  - {r: 0.41176474, g: 0.18823531, b: 0.06666667, a: 1}
+  - {r: 0, g: 0, b: 0, a: 1}
+  - {r: 0, g: 0, b: 0, a: 1}
+  - {r: 0, g: 0, b: 0, a: 1}
+  - {r: 0, g: 0, b: 0, a: 1}
+  - {r: 0, g: 0, b: 0, a: 1}
+  - {r: 0, g: 0, b: 0, a: 1}
+  - {r: 0, g: 0, b: 0, a: 1}
+  - {r: 0, g: 0, b: 0, a: 1}
+  - {r: 0, g: 0, b: 0, a: 1}
+  - {r: 0, g: 0, b: 0, a: 1}
+  defaultSkin: {r: 0.12941177, g: 0.20392159, b: 0.227451, a: 1}
+  isEyes: 0
 --- !u!1 &6804158757058885812
 GameObject:
   m_ObjectHideFlags: 0
@@ -626,7 +633,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -0.0000076293945, y: 0}
+  m_AnchoredPosition: {x: -0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &8562537892310296238
@@ -650,14 +657,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0, g: 0, b: 0, a: 0}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: e3dcc8c682e90ae4590916606e18288a, type: 3}
+  m_Sprite: {fileID: 21300000, guid: b39bf85076614fc4988a7cd101660310, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -681,16 +688,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SheepColor
   sheep: {fileID: 554251435882113681}
   sheepSkin:
-  - {r: 0.11764707, g: 1, b: 0.9607844, a: 1}
-  - {r: 0.6392157, g: 0.26666668, b: 0.50980395, a: 1}
-  - {r: 0.78823537, g: 0.7725491, b: 0.7607844, a: 1}
-  - {r: 1, g: 0.3921569, b: 0.2784314, a: 1}
-  - {r: 0.2627451, g: 0.26666668, b: 0.30980393, a: 1}
-  - {r: 0.97647065, g: 0.27058825, b: 0.48235297, a: 1}
-  - {r: 0.30588236, g: 0.09019608, b: 0.21568629, a: 1}
-  - {r: 1, g: 0.8000001, b: 0, a: 1}
-  - {r: 0.69411767, g: 0, b: 0.32156864, a: 1}
-  - {r: 0.9490197, g: 0.9568628, b: 0.6392157, a: 1}
+  - {r: 0.41176474, g: 0.5803922, b: 0.8470589, a: 1}
+  - {r: 0.9725491, g: 0.64705884, b: 0.9058824, a: 1}
+  - {r: 0.95294124, g: 0.8980393, b: 0.8313726, a: 1}
+  - {r: 0.86666673, g: 0.2509804, b: 0.30588236, a: 1}
+  - {r: 0.53333336, g: 0.48235297, b: 0.7607844, a: 1}
+  - {r: 1, g: 0.4156863, b: 0.6039216, a: 1}
+  - {r: 0.5647059, g: 0.08627451, b: 0.3529412, a: 1}
+  - {r: 1, g: 0.80392164, b: 0.20392159, a: 1}
+  - {r: 0.8352942, g: 0, b: 0.3529412, a: 1}
+  - {r: 1, g: 0.9294118, b: 0.6, a: 1}
+  defaultSkin: {r: 0, g: 0, b: 0, a: 0}
+  isEyes: 1
 --- !u!1 &7579045999433200807
 GameObject:
   m_ObjectHideFlags: 0
@@ -726,7 +735,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -0.0000076293945, y: 0}
+  m_AnchoredPosition: {x: -0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2256101147033791944
@@ -750,14 +759,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.32941177, g: 0.47450984, b: 0.5411765, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: f6066ded172dcf444b5bc8a9a0fe61b9, type: 3}
+  m_Sprite: {fileID: 21300000, guid: a2d8006abd48a534ca82a2576d3b9a63, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -781,16 +790,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SheepColor
   sheep: {fileID: 554251435882113681}
   sheepSkin:
-  - {r: 0.039215688, g: 0.24705884, b: 0.6156863, a: 1}
-  - {r: 0.86666673, g: 0.1764706, b: 0.7058824, a: 1}
-  - {r: 0.6784314, g: 0.5764706, b: 0.43137258, a: 1}
-  - {r: 0.6156863, g: 0.24313727, b: 0.0627451, a: 1}
-  - {r: 0.3137255, g: 0.24313727, b: 0.40000004, a: 1}
-  - {r: 0.41176474, g: 0, b: 0.1137255, a: 1}
-  - {r: 0.12941177, g: 0.09019608, b: 0.16470589, a: 1}
-  - {r: 0.62352943, g: 0.32941177, b: 0, a: 1}
-  - {r: 0.019607844, g: 0.16078432, b: 0.1137255, a: 1}
-  - {r: 0.33333334, g: 0.15686275, b: 0.20784315, a: 1}
+  - {r: 0.13725491, g: 0.25490198, b: 0.73333335, a: 1}
+  - {r: 0.9725491, g: 0.34509805, b: 0.6745098, a: 1}
+  - {r: 0.78823537, g: 0.6784314, b: 0.5137255, a: 1}
+  - {r: 0.5372549, g: 0.14117648, b: 0.09411766, a: 1}
+  - {r: 0.11764707, g: 0.11764707, b: 0.21960786, a: 1}
+  - {r: 0.60784316, g: 0, b: 0.121568635, a: 1}
+  - {r: 0.18431373, g: 0.03137255, b: 0.2509804, a: 1}
+  - {r: 0.5921569, g: 0.29411766, b: 0, a: 1}
+  - {r: 0.03137255, g: 0.30588236, b: 0.18823531, a: 1}
+  - {r: 0.8352942, g: 0.4666667, b: 0, a: 1}
+  defaultSkin: {r: 0.32941177, g: 0.4784314, b: 0.5411765, a: 1}
+  isEyes: 0
 --- !u!1 &8032336300072813190
 GameObject:
   m_ObjectHideFlags: 0
@@ -850,14 +861,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.8588236, g: 0.9490197, b: 0.9725491, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 1c27c04719ece8e44978362bc8cd1422, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 6660a699e31fb8142b1141ac672ffdd2, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -881,88 +892,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SheepColor
   sheep: {fileID: 554251435882113681}
   sheepSkin:
-  - {r: 0.2392157, g: 0.5921569, b: 1, a: 1}
-  - {r: 1, g: 1, b: 1, a: 1}
-  - {r: 0.8470589, g: 0.8117648, b: 0.7607844, a: 1}
-  - {r: 1, g: 0.6666667, b: 0.34901962, a: 1}
-  - {r: 0.15294118, g: 0.15294118, b: 0.20784315, a: 1}
-  - {r: 0.92549026, g: 0.14509805, b: 0.38431376, a: 1}
-  - {r: 0.24313727, g: 0.09019608, b: 0.30980393, a: 1}
-  - {r: 1, g: 0.627451, b: 0.03137255, a: 1}
-  - {r: 0.16470589, g: 0.49803925, b: 0.36078432, a: 1}
-  - {r: 0.97647065, g: 0.90196085, b: 0.6431373, a: 1}
---- !u!1 &8862595465756386793
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 6589033987694363028}
-  - component: {fileID: 7031770033555404448}
-  - component: {fileID: 3242160560897798384}
-  m_Layer: 5
-  m_Name: default
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &6589033987694363028
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8862595465756386793}
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 3381196610115773440}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -0.0000076293945, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!222 &7031770033555404448
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8862595465756386793}
-  m_CullTransparentMesh: 1
---- !u!114 &3242160560897798384
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8862595465756386793}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 04ca31061bb898446b0f6d07c38785fb, type: 3}
-  m_Type: 0
-  m_PreserveAspect: 1
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
+  - {r: 0.28235295, g: 0.4901961, b: 0.83921576, a: 1}
+  - {r: 0.9607844, g: 0.54901963, b: 0.77647066, a: 1}
+  - {r: 0.909804, g: 0.83921576, b: 0.7372549, a: 1}
+  - {r: 0.86274517, g: 0.35686275, b: 0.31764707, a: 1}
+  - {r: 0.20000002, g: 0.20000002, b: 0.29803923, a: 1}
+  - {r: 1, g: 0.18823531, b: 0.43921572, a: 1}
+  - {r: 0.29411766, g: 0.10980393, b: 0.3803922, a: 1}
+  - {r: 1, g: 0.6, b: 0.023529414, a: 1}
+  - {r: 0.07450981, g: 0.54509807, b: 0.34901962, a: 1}
+  - {r: 1, g: 0.7803922, b: 0.3921569, a: 1}
+  defaultSkin: {r: 0.8588236, g: 0.9490197, b: 0.9725491, a: 1}
+  isEyes: 0

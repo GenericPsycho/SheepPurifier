@@ -1,19 +1,19 @@
 fileFormatVersion: 2
-guid: 16eebb2c03ef5aa4599c7ea5a1e9d11a
+guid: 4c5deec6c92ea084292c522fd06ff08e
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -6508905164398681271
-    second: Sheep_Deceit2_0
+      213: 3954304536340885980
+    second: sheep_SkinBorder_0
   - first:
-      213: 6910344140311682244
-    second: Sheep_Deceit2_1
+      213: -4213013835393033846
+    second: sheep_SkinBorder_1
   - first:
-      213: 3006638911905568407
-    second: Sheep_Deceit2_2
+      213: -5297145701288009277
+    second: sheep_SkinBorder_2
   - first:
-      213: -1255571153789112187
-    second: Sheep_Deceit2_3
+      213: 933819297430538378
+    second: sheep_SkinBorder_3
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -122,13 +122,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Sheep_Deceit2_0
+      name: sheep_SkinBorder_0
       rect:
         serializedVersion: 2
-        x: 20
-        y: 226
-        width: 646
-        height: 305
+        x: 35
+        y: 241
+        width: 649
+        height: 307
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -137,19 +137,19 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 943af471d39bba5a0800000000000000
-      internalID: -6508905164398681271
+      spriteID: cd17056660380e630800000000000000
+      internalID: 3954304536340885980
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Sheep_Deceit2_1
+      name: sheep_SkinBorder_1
       rect:
         serializedVersion: 2
-        x: 855
-        y: 183
-        width: 147
+        x: 872
+        y: 199
+        width: 146
         height: 116
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -159,20 +159,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4ccdafe026976ef50800000000000000
-      internalID: 6910344140311682244
+      spriteID: a89979bfc3e5885c0800000000000000
+      internalID: -4213013835393033846
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Sheep_Deceit2_2
+      name: sheep_SkinBorder_2
       rect:
         serializedVersion: 2
-        x: 158
-        y: 81
-        width: 161
-        height: 127
+        x: 175
+        y: 97
+        width: 160
+        height: 128
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -181,20 +181,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7969ff7192ab9b920800000000000000
-      internalID: 3006638911905568407
+      spriteID: 3c1ad37dc02cc76b0800000000000000
+      internalID: -5297145701288009277
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Sheep_Deceit2_3
+      name: sheep_SkinBorder_3
       rect:
         serializedVersion: 2
-        x: 417
-        y: 0
-        width: 152
-        height: 122
+        x: 435
+        y: 15
+        width: 150
+        height: 123
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -203,8 +203,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5803c2c10b0539ee0800000000000000
-      internalID: -1255571153789112187
+      spriteID: a8880c314b795fc00800000000000000
+      internalID: 933819297430538378
       vertices: []
       indices: 
       edges: []
@@ -223,10 +223,10 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Sheep_Deceit2_0: -6508905164398681271
-      Sheep_Deceit2_1: 6910344140311682244
-      Sheep_Deceit2_2: 3006638911905568407
-      Sheep_Deceit2_3: -1255571153789112187
+      sheep_SkinBorder_0: 3954304536340885980
+      sheep_SkinBorder_1: -4213013835393033846
+      sheep_SkinBorder_2: -5297145701288009277
+      sheep_SkinBorder_3: 933819297430538378
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

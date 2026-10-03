@@ -9,9 +9,8 @@ public class SheepController : MonoBehaviour
     public GameObject pointsPrefab; 
 
     [Header("Others")]
-    public GameObject sheepDefault;
     public GameObject sheepOutline;
-    private int sheepID, points, otherSheeps, recorruptChance, cookieID = -1;
+    public int sheepID = -1, points, otherSheeps, recorruptChance, cookieID = -1;
     private bool isRandom, isPure, pureReader, tableReset, challenge;
 
     private SaveController save;
@@ -26,11 +25,6 @@ public class SheepController : MonoBehaviour
         pureReader = true;
         points = 0;
         outlineState(false, Color.white);
-    }
-
-    void Update()
-    {
-        sheepDefault.SetActive(isPure);
     }
 
     public void sheepPress()
@@ -99,6 +93,11 @@ public class SheepController : MonoBehaviour
         return i;
     }
 
+    public int getRealID()
+    {
+        return sheepID;
+    }
+
     public void setID(int i)
     {
         if(challenge && cookieID != -1 && Random.Range(0, 99) < (save.GetGame_Chance(true) + 0.05))
@@ -128,6 +127,11 @@ public class SheepController : MonoBehaviour
     public void setPure(bool b)
     {
         isPure = b;
+        if (b == true)
+        {
+            sheepID = -1;
+            isRandom = false;
+        }
     }
 
     public void setCorruptSound(bool b)

@@ -57,7 +57,7 @@ MonoBehaviour:
       m_Items: []
   - m_Id: 3241901035520
     m_Localized: "Imita aleatoriamente el m\xE9todo de purificaci\xF3n de todas las
-      dem\xE1s ovejas (necesita Luz de la Verdad si imita a las ovejas de Harina)"
+      dem\xE1s ovejas, dependiendo del color de sus ojos"
     m_Metadata:
       m_Items: []
   - m_Id: 34942660382720

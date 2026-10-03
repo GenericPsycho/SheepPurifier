@@ -7,21 +7,25 @@ public class LightController : MonoBehaviour
     public bool isTruth; // False = Apathy (Default); True = Truth
     public Sprite[] lamp = new Sprite[2];
     public Color[] outlineColor = new Color[2];
+    public GameObject radius;
     private int collideCheck;
     private bool drag;
     private Vector3 offset, startPos;
     private Image img;
     private Color useColor;
-    public SheepController checkSheep;
+    public SheepController[] checkSheep = new SheepController[6];
     GameObject player;
 
     void Start()
     {
+        if (radius != null)
+        {
+            radius.SetActive(false);
+        }
         startPos = transform.position;
         collideCheck = isTruth ? 9 : 2;
         useColor = isTruth ? outlineColor[1] : outlineColor[0];
-        img = GetComponent<Image>();
-        img.sprite = lamp[isTruth ? 1 : 0];
+        gameObject.GetComponent<Image>().sprite = lamp[isTruth ? 1 : 0];
         player = GameObject.FindGameObjectWithTag("Player");
     }
     void Update()
@@ -36,6 +40,8 @@ public class LightController : MonoBehaviour
         }
         if (drag)
             transform.position = Camera.main.ScreenToWorldPoint(Input.mousePosition) + offset;
+        if(radius != null)
+            radius.SetActive(drag);
     }
     
     public void startDrag()
@@ -47,19 +53,22 @@ public class LightController : MonoBehaviour
 
     public void endDrag()
     {
-        if (checkSheep != null)
+        foreach(SheepController sheep in checkSheep)
         {
-            bool rid = (checkSheep != null && checkSheep.getID() == collideCheck);
-            if (rid)
-                checkSheep.purifySheep(2);
+            if (sheep != null)
+            {
+                bool rid = (sheep != null && sheep.getID() == collideCheck);
+                if (rid)
+                    sheep.purifySheep(2);
+            }
+            drag = false;
+            if (player != null)
+                transform.position = !player.GetComponent<GameController>().GetPaused() ? startPos : transform.position;
+            else
+                transform.position = startPos;
         }
-        drag = false;
-        if (player != null)
-            transform.position = !player.GetComponent<GameController>().GetPaused() ? startPos : transform.position;
-        else
-            transform.position = startPos;
     }
-
+/*
     void OnTriggerEnter2D(Collider2D col)
     {
         checkSheep = col.gameObject.GetComponent<SheepController>();
@@ -70,5 +79,15 @@ public class LightController : MonoBehaviour
     {
         checkSheep.outlineState(false, useColor);
         checkSheep = null;
+    }
+*/
+    public Color getColor()
+    {
+        return useColor;
+    }
+    
+    public bool getTruth()
+    {
+        return isTruth;
     }
 }

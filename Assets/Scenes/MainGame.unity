@@ -288,7 +288,6 @@ RectTransform:
   m_Children:
   - {fileID: 1485535986}
   - {fileID: 1881341714}
-  - {fileID: 1606254754}
   - {fileID: 1359543573}
   - {fileID: 262906512}
   - {fileID: 1996500671}
@@ -2242,52 +2241,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1536168053}
   m_CullTransparentMesh: 1
---- !u!1001 &1606254753
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 185310822}
-    m_Modifications:
-    - target: {fileID: 7390758428917669445, guid: a12f5a58b727cec4bb592494a1d180d6, type: 3}
-      propertyPath: m_Name
-      value: PrefControl
-      objectReference: {fileID: 0}
-    - target: {fileID: 7390758428917669445, guid: a12f5a58b727cec4bb592494a1d180d6, type: 3}
-      propertyPath: m_TagString
-      value: Untagged
-      objectReference: {fileID: 0}
-    - target: {fileID: 8155652312695706136, guid: a12f5a58b727cec4bb592494a1d180d6, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8155652312695706136, guid: a12f5a58b727cec4bb592494a1d180d6, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8155652312695706136, guid: a12f5a58b727cec4bb592494a1d180d6, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8155652312695706136, guid: a12f5a58b727cec4bb592494a1d180d6, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8155652312695706136, guid: a12f5a58b727cec4bb592494a1d180d6, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: a12f5a58b727cec4bb592494a1d180d6, type: 3}
---- !u!224 &1606254754 stripped
-RectTransform:
-  m_CorrespondingSourceObject: {fileID: 8155652312695706136, guid: a12f5a58b727cec4bb592494a1d180d6, type: 3}
-  m_PrefabInstance: {fileID: 1606254753}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1632834605
 PrefabInstance:
   m_ObjectHideFlags: 0
