@@ -57,7 +57,8 @@ public class TransitionControl : MonoBehaviour
         yield return new WaitForSecondsRealtime(0.25f);
         //tip.text = LocalizationSettings.StringDatabase.GetLocalizedString("TransitionTips", "tip" + Random.Range(0, 2).ToString());
         loading.SetActive(true);
-        yield return new WaitForSecondsRealtime(1.0f);
+        //yield return new WaitForSecondsRealtime(1.0f);
+        //yield return new WaitForSecondsRealtime(0.5f);
         AsyncOperation op = SceneManager.LoadSceneAsync(nextScene);
         while(!op.isDone)
         {

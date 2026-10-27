@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEditor;
 using System.Collections;
 
 public class SheepController : MonoBehaviour
@@ -10,21 +11,29 @@ public class SheepController : MonoBehaviour
 
     [Header("Others")]
     public GameObject sheepOutline;
-    public int sheepID = -1, points, otherSheeps, recorruptChance, cookieID = -1;
-    private bool isRandom, isPure, pureReader, tableReset, challenge;
+    private Color[] selectOutl = new Color[3];
+    private int sheepID = -1, points, otherSheeps, recorruptChance, cookieID = -1;
+    private bool isRandom, isPure, pureReader, tableReset, challenge, selected, lampOn;
 
     private SaveController save;
     void Start()
     {
+        for(int i = 7; i < 10; i++)
+            selectOutl[i - 7] = gameObject.transform.GetChild(3).GetComponent<SheepColor>().sheepSkin[i];
         GameObject control = GameObject.Find("Controller");
         save = control.GetComponent<SaveController>();
-
         GameObject[] sheepcount = GameObject.FindGameObjectsWithTag("Sheep");
         otherSheeps = sheepcount.Length;
         isPure = true;
         pureReader = true;
         points = 0;
-        outlineState(false, Color.white);
+        //outlineState(false, Color.white);
+    }
+
+    void Update()
+    {
+        if ((sheepID == 7 || sheepID == 8) && !lampOn)
+            outlineState(selected, selectOutl[isRandom ? 2 : sheepID - 7]);
     }
 
     public void sheepPress()
@@ -36,6 +45,7 @@ public class SheepController : MonoBehaviour
     {
         if (idcheck == sheepID && !isPure)
         {
+            selectSheep(false);
             fadeFX(1.0f);
             pointFX();
 
@@ -63,6 +73,11 @@ public class SheepController : MonoBehaviour
     {
         sheepOutline.SetActive(state);
         sheepOutline.GetComponent<Image>().color = hex;
+    }
+
+    public void selectSheep(bool state)
+    {
+        selected = state;
     }
 
     private void fadeFX(float f)
@@ -132,6 +147,11 @@ public class SheepController : MonoBehaviour
             sheepID = -1;
             isRandom = false;
         }
+    }
+
+    public void setLamp(bool b)
+    {
+        lampOn = b;
     }
 
     public void setCorruptSound(bool b)

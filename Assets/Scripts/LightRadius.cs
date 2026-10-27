@@ -25,6 +25,7 @@ public class LightRadius : MonoBehaviour
             {
                 lamp.checkSheep[i] = col.gameObject.GetComponent<SheepController>();
                 lamp.checkSheep[i].outlineState(true, lamp.getColor());
+                lamp.checkSheep[i].setLamp(true);
                 alreadyGot = true;
             }
         }
@@ -37,6 +38,7 @@ public class LightRadius : MonoBehaviour
             if (lamp.checkSheep[i] == col.gameObject.GetComponent<SheepController>())
             {
                 lamp.checkSheep[i].outlineState(false, lamp.getColor());
+                lamp.checkSheep[i].setLamp(false);
                 lamp.checkSheep[i] = null;
             }
         }

@@ -162,11 +162,12 @@ MonoBehaviour:
   fadePrefab: {fileID: 2117216392992982830, guid: f31286be3f3c8c344a34f42f0e75e1a9, type: 3}
   pointsPrefab: {fileID: 7235001513660977382, guid: 7772287b846f64746a8eb2b17bd75923, type: 3}
   sheepOutline: {fileID: 2012642669943448059}
-  sheepID: -1
-  points: 0
-  otherSheeps: 0
-  recorruptChance: 0
-  cookieID: -1
+  selectOutl:
+  - {r: 0, g: 0, b: 0, a: 0}
+  - {r: 0, g: 0, b: 0, a: 0}
+  - {r: 0, g: 0, b: 0, a: 0}
+  selected: 0
+  lampOn: 0
 --- !u!114 &6399270753450257765
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -276,6 +277,18 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
+        - m_Target: {fileID: 166415345832959834}
+          m_TargetAssemblyTypeName: SheepController, Assembly-CSharp
+          m_MethodName: selectSheep
+          m_Mode: 6
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 1
+          m_CallState: 2
   - eventID: 10
     callback:
       m_PersistentCalls:
@@ -288,6 +301,18 @@ MonoBehaviour:
             m_ObjectArgument: {fileID: 0}
             m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
             m_IntArgument: 7
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+        - m_Target: {fileID: 166415345832959834}
+          m_TargetAssemblyTypeName: SheepController, Assembly-CSharp
+          m_MethodName: selectSheep
+          m_Mode: 6
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
             m_FloatArgument: 0
             m_StringArgument: 
             m_BoolArgument: 0

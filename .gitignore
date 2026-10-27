@@ -46,6 +46,9 @@
 .vs/
 .vscode/
 
+# Build directory
+.builds/
+
 # Gradle cache directory
 .gradle/
 

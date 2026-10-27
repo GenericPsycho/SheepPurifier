@@ -140,7 +140,7 @@ MonoBehaviour:
     Data4: -729056877
   Banks:
   - {fileID: 4028134398851124211}
-  IsStream: 0
+  IsStream: 1
   Is3D: 0
   IsOneShot: 1
   Parameters:
@@ -286,7 +286,7 @@ MonoBehaviour:
   Path: ../SheepPurifierFMOD/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639264030352059844
+  lastModified: 639286361038282417
   FileSizes:
   - Name: Desktop
     Value: 1776
@@ -311,7 +311,7 @@ MonoBehaviour:
     Data4: 1928813755
   Banks:
   - {fileID: 4028134398851124211}
-  IsStream: 0
+  IsStream: 1
   Is3D: 0
   IsOneShot: 1
   Parameters:
@@ -387,7 +387,7 @@ MonoBehaviour:
     Data4: -2105479468
   Banks:
   - {fileID: 4028134398851124211}
-  IsStream: 0
+  IsStream: 1
   Is3D: 0
   IsOneShot: 1
   Parameters:
@@ -482,7 +482,7 @@ MonoBehaviour:
   Path: ../SheepPurifierFMOD/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639264030352039874
+  lastModified: 639286361038262466
   FileSizes:
   - Name: Desktop
     Value: 1988
@@ -680,7 +680,7 @@ MonoBehaviour:
     Data4: 1544946888
   Banks:
   - {fileID: 4028134398851124211}
-  IsStream: 0
+  IsStream: 1
   Is3D: 0
   IsOneShot: 1
   Parameters:
@@ -732,7 +732,7 @@ MonoBehaviour:
     Data4: 1688557712
   Banks:
   - {fileID: 4028134398851124211}
-  IsStream: 0
+  IsStream: 1
   Is3D: 0
   IsOneShot: 1
   Parameters:
@@ -785,7 +785,7 @@ MonoBehaviour:
   - {fileID: -3003088676371521399}
   StringsBanks:
   - {fileID: -6532593021253455600}
-  cacheTime: 639264030353696027
+  cacheTime: 639286361044411229
   cacheVersion: 131637
 --- !u!114 &266767531375080039
 MonoBehaviour:
@@ -807,7 +807,7 @@ MonoBehaviour:
     Data4: -229948400
   Banks:
   - {fileID: 4028134398851124211}
-  IsStream: 0
+  IsStream: 1
   Is3D: 0
   IsOneShot: 1
   Parameters:
@@ -862,7 +862,7 @@ MonoBehaviour:
     Data4: 662130094
   Banks:
   - {fileID: 4028134398851124211}
-  IsStream: 0
+  IsStream: 1
   Is3D: 0
   IsOneShot: 1
   Parameters:
@@ -890,7 +890,7 @@ MonoBehaviour:
     Data4: -1040489408
   Banks:
   - {fileID: 4028134398851124211}
-  IsStream: 0
+  IsStream: 1
   Is3D: 0
   IsOneShot: 1
   Parameters:
@@ -964,7 +964,7 @@ MonoBehaviour:
   Path: ../SheepPurifierFMOD/Build/Desktop/sfx.bank
   Name: sfx
   StudioPath: bank:/sfx
-  lastModified: 639264030353696027
+  lastModified: 639286361044411229
   FileSizes:
   - Name: Desktop
     Value: 3900480
@@ -1104,7 +1104,7 @@ MonoBehaviour:
   Path: ../SheepPurifierFMOD/Build/Desktop/music.bank
   Name: music
   StudioPath: bank:/music
-  lastModified: 639264027368666222
+  lastModified: 639286361039650339
   FileSizes:
   - Name: Desktop
     Value: 5028480
@@ -1129,7 +1129,7 @@ MonoBehaviour:
     Data4: -1548934492
   Banks:
   - {fileID: 4028134398851124211}
-  IsStream: 0
+  IsStream: 1
   Is3D: 0
   IsOneShot: 1
   Parameters:
@@ -1181,7 +1181,7 @@ MonoBehaviour:
     Data4: 2013779184
   Banks:
   - {fileID: 4028134398851124211}
-  IsStream: 0
+  IsStream: 1
   Is3D: 0
   IsOneShot: 0
   Parameters:
@@ -1335,7 +1335,7 @@ MonoBehaviour:
     Data4: -15257451
   Banks:
   - {fileID: 4028134398851124211}
-  IsStream: 0
+  IsStream: 1
   Is3D: 0
   IsOneShot: 1
   Parameters:

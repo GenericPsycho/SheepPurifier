@@ -20,7 +20,7 @@ public class CookieController : MonoBehaviour
     private Image cookie;
     private Animator anim;
     private GameObject subTL;
-    private bool subTLWait, subActive;
+    private bool subTLWait, subActive, canSquish;
 
     private SaveController save;
 
@@ -135,22 +135,28 @@ public class CookieController : MonoBehaviour
         playVoice(0);
         yield return new WaitForSeconds(0.25f);
         anim.SetTrigger("DefaultAnim");
+        canSquish = true;
     }
 
     private void CookieVictory()
     {
+        canSquish = false;
         cookie.sprite = spriteVictory[cookieID];
         playVoice(2);
     }
 
     private void CookieSqueak()
     {
-        FMODController.instance.PlayTable(3);
-        anim.SetTrigger("SqueakAnim");
+        if (canSquish)
+        {
+            FMODController.instance.PlayTable(3);
+            anim.SetTrigger("SqueakAnim");
+        }
     }
 
     private IEnumerator CookieDefeat()
     {
+        canSquish = false;
         cookie.sprite = spriteDefeat[cookieID];
         playVoice(1);
         yield return null;

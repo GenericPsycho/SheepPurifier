@@ -8,37 +8,63 @@ using TMPro;
 
 public class SettingControl : MonoBehaviour
 {
+    [Header("General")]
     private SaveController save;
-    public RectTransform helpContent, settingContent;
-    public Image barrier;
-    public Button back;
+    public bool isHelp = false;
+    public RectTransform rectContent;
+    Animator anim;
+    bool isEnter = false;
+
+    [Header("Settings")]
     public TMP_Dropdown langSel;
     public Slider music, sfx, voice;
     public Toggle subsel;
     public GameObject[] menuOnly;
     bool changeL;
+
+    [Header("Help")]
     ScrollRect scroll;
-    Animator anim;
 
     void Start()
     {
         GameObject control = GameObject.Find("Controller");
         save = control.GetComponent<SaveController>();
-
         anim = GetComponent<Animator>();
-        scroll = GetComponent<ScrollRect>();
-        back.gameObject.SetActive(false);
-        helpContent.gameObject.SetActive(false);
-        StartCoroutine(SetContent());
-        music.value = FMODController.instance.GetMusicVolume();
-        sfx.value = FMODController.instance.GetSFXVolume();
-        voice.value = FMODController.instance.GetVoiceVolume();
-        langSel.value = save.GetConfig_Lan();
-        subsel.isOn = save.GetConfig_Sub();
+        if (!isHelp)
+        {
+            music.value = FMODController.instance.GetMusicVolume();
+            sfx.value = FMODController.instance.GetSFXVolume();
+            voice.value = FMODController.instance.GetVoiceVolume();
+            langSel.value = save.GetConfig_Lan();
+            subsel.isOn = save.GetConfig_Sub();
 
-        GameObject player = GameObject.FindGameObjectWithTag("Player");
-        for(int i = 0; i < menuOnly.Length; i++)
-            menuOnly[i].SetActive(player == null);
+            GameObject player = GameObject.FindGameObjectWithTag("Player");
+            for(int i = 0; i < menuOnly.Length; i++)
+                menuOnly[i].SetActive(player == null);
+            rectContent.localPosition = new Vector3(0, (player == null) ? 0 : -46.17f, 0);
+            rectContent.localScale = new Vector3((player == null) ? 1 : 1.22f, (player == null) ? 1 : 1.22f, (player == null) ? 1 : 1.22f);
+        }
+        else
+            scroll = GetComponent<ScrollRect>();
+        StartCoroutine(SetContent());
+
+    }
+
+    void Update()
+    {
+        if (isHelp && isEnter && scroll != null)
+            scroll.verticalScrollbar.value = 1;
+    }
+
+    public void setPos(bool menu)
+    {
+        if (!isHelp)
+        {
+            GameObject player = GameObject.FindGameObjectWithTag("Player");
+            float menu_y = (player == null) ? 3.84f : 2.91f, menu_s = (player == null) ? 1.0f : 1.22f;
+            rectContent.position = new Vector3(0, menu_y, 90);
+            rectContent.localScale = new Vector3(menu_s, menu_s, menu_s);
+        }
     }
 
     public void SFX()
@@ -59,14 +85,6 @@ public class SettingControl : MonoBehaviour
             p.transform.SetParent(GameObject.FindGameObjectWithTag("Canvas").transform, false);
             StartCoroutine(setLang(langSel.value, p));
         }
-    }
-
-    public void openHelp(bool open)
-    {
-        back.gameObject.SetActive(open);
-        barrier.gameObject.SetActive(!open);
-        settingContent.gameObject.SetActive(!open);
-        scroll.content = open ? helpContent : settingContent;
     }
 
     public void SetMusicVolume()
@@ -93,19 +111,19 @@ public class SettingControl : MonoBehaviour
 
     private IEnumerator SetContent()
     {
+        isEnter = true;
         anim.SetTrigger("Enter");
         yield return new WaitForSecondsRealtime(0.166f);
-        helpContent.anchoredPosition  = new Vector2(0, 0);
-        settingContent.anchoredPosition  = new Vector2(0, 0);
+        setPos((GameObject.FindGameObjectWithTag("Player") == null));
         yield return new WaitForSecondsRealtime(0.183f);
-        helpContent.gameObject.SetActive(true);
         changeL = true;
+        isEnter = false;
     }
 
     private IEnumerator Closing()
     {
-        save.SaveSettings(music.value, sfx.value, voice.value, langSel.value, subsel.isOn, save.GetConfig_LastDif());
-        helpContent.gameObject.SetActive(false);
+        if (!isHelp)
+            save.SaveSettings(music.value, sfx.value, voice.value, langSel.value, subsel.isOn, save.GetConfig_LastDif());
         anim.SetTrigger("Exit");
         yield return new WaitForSecondsRealtime(0.35f);
         GameObject player = GameObject.FindGameObjectWithTag("Player");
