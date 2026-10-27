@@ -34,6 +34,7 @@
 		<relationship name="platforms">
 			<destination>{8f2d042a-7fa1-42ac-9d0a-fa27259476c4}</destination>
 			<destination>{e9977438-6e57-4ae6-bf08-3a1cd3380bc1}</destination>
+			<destination>{3b84fc47-9aa3-4b05-bdf6-4c9ff3d630be}</destination>
 		</relationship>
 	</object>
 </objects>

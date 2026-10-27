@@ -7,6 +7,9 @@
 		<property name="quality">
 			<value>37</value>
 		</property>
+		<property name="loadingMode">
+			<value>2</value>
+		</property>
 		<relationship name="platform">
 			<destination>{e9977438-6e57-4ae6-bf08-3a1cd3380bc1}</destination>
 		</relationship>
